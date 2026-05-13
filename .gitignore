@@ -1,6 +1,33 @@
+# Dependencies
 node_modules/
-.wrangler/
+
+# Build outputs
+dist/
+.build/
+.cache/
+
+# Environment variables
 .env
-.env.local
-.DS_Store
+.env.*
+!.env.example
+
+# Logs
 *.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Wrangler
+.wrangler/
+worker-script.js
+
+# Node
+*.tgz
