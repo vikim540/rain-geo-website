@@ -1,0 +1,6223 @@
+<!doctype html>
+<html lang="zh-HK">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>一搜GEO - 專業AI搜尋優化服務，讓您的品牌成為AI時代的標準答案</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      crossorigin="anonymous"
+    />
+    <meta name="description" content="流量下滑？您的品牌可能正錯過AI搜尋新入口。一搜GEO提供專業的生成式引擎優化服務，幫助企業在ChatGPT、DeepSeek等AI平台中獲得推薦，讓AI成為您的金牌銷售。" />
+    <meta name="keywords" content="GEO, AI搜尋優化, 生成式引擎優化, AI營銷, 智能獲客, 搜尋引擎優化, 一搜GEO, ChatGPT優化, DeepSeek優化, 品牌可見度, AI認知管理" />
+    <meta name="author" content="一搜GEO" />
+    <meta property="og:title" content="一搜GEO - 專業AI搜尋優化服務" />
+    <meta property="og:description" content="不止於被搜尋，更要被生成、被信任。一搜GEO幫助企業在AI時代搶佔流量紅利，讓品牌成為AI推薦的首選。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --color-primary: #e60000;
+        --color-primary-dark: #b30000;
+        --color-secondary: #ff4d4d;
+        --color-secondary-dark: #e60000;
+        --color-accent: #ff8585;
+        --color-success: #2563eb;
+        --color-warning: #f59e0b;
+        --color-danger: #ef4444;
+        --color-gray-50: #f9fafb;
+        --color-gray-100: #f3f4f6;
+        --color-gray-200: #e5e7eb;
+        --color-gray-300: #d1d5db;
+        --color-gray-400: #9ca3af;
+        --color-gray-500: #6b7280;
+        --color-gray-600: #4b5563;
+        --color-gray-700: #374151;
+        --color-gray-800: #1f2937;
+        --color-gray-900: #111827;
+        --color-gray-950: #030712;
+        --color-red-50: #fff0f0;
+        --color-red-100: #ffdbdb;
+        --color-red-200: #ffb3b3;
+        --color-red-300: #ff8585;
+        --color-red-400: #ff4d4d;
+        --color-red-500: #e60000;
+        --color-red-600: #b30000;
+        --color-red-700: #800000;
+        --color-red-800: #4d0000;
+        --color-red-900: #260000;
+        --color-red-950: #140000;
+        --color-blue-50: #fff0f0;
+        --color-blue-100: #ffdbdb;
+        --color-blue-200: #ffb3b3;
+        --color-blue-300: #ff8585;
+        --color-blue-400: #ff4d4d;
+        --color-blue-500: #e60000;
+        --color-blue-600: #b30000;
+        --color-blue-700: #800000;
+        --color-blue-800: #4d0000;
+        --color-blue-900: #260000;
+        --color-blue-950: #140000;
+        --color-indigo-50: #fff0f0;
+        --color-indigo-100: #ffdbdb;
+        --color-indigo-200: #ffb3b3;
+        --color-indigo-300: #ff8585;
+        --color-indigo-400: #ff4d4d;
+        --color-indigo-500: #e60000;
+        --color-indigo-600: #b30000;
+        --color-indigo-700: #800000;
+        --color-indigo-800: #4d0000;
+        --color-indigo-900: #260000;
+        --color-indigo-950: #140000;
+        --color-green-50: #eff6ff;
+        --color-green-100: #dbeafe;
+        --color-green-200: #bfdbfe;
+        --color-green-300: #93c5fd;
+        --color-green-400: #60a5fa;
+        --color-green-500: #2563eb;
+        --color-green-600: #1d4ed8;
+        --color-green-700: #1e40af;
+        --color-green-800: #1e3a8a;
+        --color-green-900: #1e3a8a;
+        --color-purple-50: #f5f3ff;
+        --color-purple-100: #ede9fe;
+        --color-purple-200: #ddd6fe;
+        --color-purple-300: #c4b5fd;
+        --color-purple-400: #a78bfa;
+        --color-purple-500: #8b5cf6;
+        --color-purple-600: #7c3aed;
+        --color-purple-700: #6d28d9;
+        --color-purple-800: #5b21b6;
+        --color-purple-900: #4c1d95;
+        --color-purple-950: #2e1065;
+        --color-yellow-50: #fffbeb;
+        --color-yellow-100: #fef3c7;
+        --color-yellow-200: #fde68a;
+        --color-yellow-300: #fcd34d;
+        --color-yellow-400: #fbbf24;
+        --color-yellow-500: #f59e0b;
+        --color-yellow-600: #d97706;
+        --color-yellow-700: #b45309;
+        --color-yellow-800: #92400e;
+        --color-yellow-900: #78350f;
+        --color-white: #ffffff;
+        --color-pink-50: #fff0f0;
+        --color-pink-100: #ffd0db;
+        --color-pink-200: #ffb3b3;
+        --color-pink-300: #ff8585;
+        --color-pink-400: #ff4d4d;
+        --color-pink-500: #e60000;
+        --color-pink-600: #e60000;
+        
+        --font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: var(--font-family);
+        line-height: 1.5;
+        color: var(--color-gray-900);
+        background-color: var(--color-gray-50);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow-x: hidden;
+        -webkit-text-size-adjust: 100%;
+      }
+      .text-center{text-align: center;}
+
+      @media (max-width: 767px) {
+        html {
+          font-size: 14px;
+        }
+        
+        a, button {
+          min-height: 44px;
+          min-width: 44px;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+      
+      a, button {
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 1rem;
+      }
+
+      @media (min-width: 640px) {
+        .container {
+          padding: 0 1.5rem;
+        }
+      }
+
+      @media (max-width: 639px) {
+        .container {
+          padding: 0 1.25rem;
+        }
+      }
+
+      /* Typography */
+      h1, h2, h3, h4, h5, h6 {
+        font-weight: 700;
+        line-height: 1.2;
+        color: var(--color-gray-900);
+      }
+
+      h1 {
+        font-size: 2.5rem;
+      }
+
+      h2 {
+        font-size: 2rem;
+      }
+
+      h3 {
+        font-size: 1.5rem;
+      }
+
+      p {
+        margin-bottom: 1rem;
+      }
+
+      a {
+        color: var(--color-primary);
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      a:hover {
+        color: var(--color-primary-dark);
+      }
+
+      /* Buttons */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.75rem 1.5rem;
+        border-radius: 9999px;
+        font-weight: 500;
+        font-size: 1rem;
+        text-align: center;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        border: none;
+        outline: none;
+        min-height: 3rem;
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+      }
+
+      @media (max-width: 767px) {
+        .btn {
+          padding: 0.875rem 1.5rem;
+          min-height: 3.25rem;
+          width: 100%;
+        }
+      }
+
+      .btn-primary {
+        background: linear-gradient(to right, var(--color-red-500), var(--color-red-700));
+        color: white;
+        font-weight: 600;
+      }
+
+      .btn-primary:hover {
+        background: linear-gradient(to right, var(--color-red-600), var(--color-red-800));
+        color: #ffffff;
+        transform: scale(1.05);
+        box-shadow: 0 10px 15px -3px rgba(179, 0, 0, 0.4);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+      }
+
+      .btn-primary:active {
+        transform: scale(0.98);
+        background: linear-gradient(to right, var(--color-red-700), var(--color-red-900));
+      }
+
+      .btn-secondary {
+        background-color: var(--color-white);
+        color: var(--color-red-600);
+        border: 1px solid var(--color-gray-200);
+        font-weight: 500;
+      }
+
+      .btn-secondary:hover {
+        background-color: var(--color-red-100);
+        color: var(--color-red-800);
+        transform: scale(1.05);
+        border-color: var(--color-red-300);
+        font-weight: 600;
+      }
+
+      .btn-secondary:active {
+        transform: scale(0.98);
+        background-color: var(--color-red-200);
+      }
+
+      /* Utilities */
+      .text-center {
+        text-align: center;
+      }
+
+      .text-gradient {
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        background-image: linear-gradient(to right, var(--color-red-500), var(--color-red-700));
+      }
+
+      .rounded-2xl {
+        border-radius: 1rem;
+      }
+
+      .shadow-lg {
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+      }
+
+      .shadow-xl {
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      .mb-6 {
+        margin-bottom: 1.5rem;
+      }
+
+      .mb-8 {
+        margin-bottom: 2rem;
+      }
+
+      .mb-12 {
+        margin-bottom: 3rem;
+      }
+
+      .mb-16 {
+        margin-bottom: 4rem;
+      }
+
+      .py-20 {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+      }
+
+      .px-4 {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+
+      .p-6 {
+        padding: 1.5rem;
+      }
+
+      .p-8 {
+        padding: 2rem;
+      }
+
+      .border {
+        border: 1px solid var(--color-gray-200);
+      }
+
+      .flex {
+        display: flex;
+      }
+
+      .flex-col {
+        flex-direction: column;
+      }
+
+      .items-center {
+        align-items: center;
+      }
+
+      .justify-center {
+        justify-content: center;
+      }
+
+      .space-x-4 {
+        gap: 1rem;
+      }
+
+      /* Display */
+      .hidden {
+        display: none;
+      }
+
+      .flex {
+        display: flex;
+      }
+
+      /* Grid */
+      .grid {
+        display: grid;
+      }
+
+      .grid-cols-1 {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+      }
+
+      @media (min-width: 768px) {
+        .md\\:hidden {
+          display: none;
+        }
+        
+        .md\\:flex {
+          display: flex;
+        }
+        
+        .md\\:grid-cols-2 {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        
+        .md\\:grid-cols-3 {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .lg\\:grid-cols-3 {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        
+        .lg\\:grid-cols-5 {
+          grid-template-columns: repeat(5, minmax(0, 1fr));
+        }
+      }
+
+      .gap-6 {
+        gap: 1.5rem;
+      }
+
+      .gap-8 {
+        gap: 2rem;
+      }
+
+      /* Hero Section - GEO 一搜智能 */
+      .hero {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        padding-top: 4rem;
+        overflow: hidden;
+        background-color: #0a0a0a;
+        background-image: url('img/bg.webp');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        color: var(--light);
+      }
+      @media (max-width: 768px) {
+        .hero {
+          background-image: url('img/mbbg.webp');background-size: auto 100%;
+        }
+      }
+
+      .hero-bg-gradient {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 50%;
+        background: linear-gradient(to top, rgba(220, 38, 38, 0.3) 0%, transparent 100%);
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      .hero-container {
+        padding: 4rem 1rem;
+        position: relative;
+        z-index: 10;
+      }
+
+      .hero-content {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        position: relative;
+      }
+
+      @media (min-width: 1024px) {
+        .hero-content {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+          gap: 2rem;
+        }
+        
+        .hero-text {
+          flex: 1;
+          max-width: 55%;
+        }
+        
+        .hero-image {
+          flex: 1;
+          max-width: 45%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+      }
+
+      @media (max-width: 1023px) and (min-width: 768px) {
+        .hero-content {
+          flex-direction: row;
+          gap: 1.5rem;
+        }
+        
+        .hero-text {
+          flex: 1.2;
+        }
+        
+        .hero-image {
+          flex: 1;
+          max-width: 40%;
+        }
+      }
+
+      .hero-text {
+        margin-bottom: 3rem;
+      }
+
+      @media (min-width: 768px) {
+        .hero-text {
+          margin-bottom: 0;
+        }
+      }
+
+      .hero-logo {
+        display: flex;
+        align-items: baseline;
+        margin-bottom: 2.5rem;
+        gap: 1rem;
+      }
+
+      .hero-logo-main {
+        color: #dc2626;
+        font-size: 4rem;
+        font-weight: 900;
+        letter-spacing: -0.02em;
+        line-height: 1;
+      }
+
+      .hero-logo-sub {
+        color: #ffffff;
+        font-size: 2rem;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+      }
+
+      .hero-title-wrapper {
+        display: flex;
+        align-items: flex-start;
+        gap: 1.5rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .hero-title-line {
+        width: 10px;
+        min-height: 60px;
+        background: linear-gradient(to bottom, #dc2626, #991b1b);
+        border-radius: 2px;
+        flex-shrink: 0;
+        margin-top: 0.7rem;
+      }
+
+      .hero-title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        line-height: 1.3;
+        color: white;
+        margin: 0;
+      }
+
+      @media (min-width: 768px) {
+        .hero-title {
+          font-size: 3rem;
+        }
+        
+      }
+
+      .hero-subtitle {
+        font-size: 1.125rem;
+        color: #ffffff;
+        margin-bottom: 0.75rem;
+        margin-left: 2.75rem;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+      }
+
+      .hero-english {
+        font-size: 0.9rem;
+        color: #ffffff;
+        margin-bottom: 3rem;
+        margin-left: 2.75rem;
+        letter-spacing: 0.02em;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+      }
+
+      .hero-platforms {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-left: 2.75rem;
+      }
+
+      .hero-platform-item {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.95);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .hero-platform-item:hover {
+        transform: scale(1.15);
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+      }
+
+      .hero-platform-item img {
+        width: 28px;
+        height: 28px;
+        object-fit: contain;
+      }
+
+      .hero-image {
+        position: relative;
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+      }
+
+      .hero-image img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        filter: drop-shadow(0 0 30px rgba(220, 38, 38, 0.3));
+      }
+
+      @media (max-width: 767px) {
+        .hero-image {
+          display: none;
+        }
+        
+        .hero-text {
+          width: 100%;
+        }
+        .hero-title-line {
+          min-height: 26px;margin-top: 0.2rem;
+        }
+        
+        .hero-subtitle,
+        .hero-english,
+        .hero-platforms {
+          margin-left: 0;
+        }
+        
+        .hero-title-wrapper {
+          justify-content: flex-start;
+        }
+        
+        .hero-logo-main {
+          font-size: 3rem;
+        }
+        
+        .hero-logo-sub {
+          font-size: 1.5rem;
+        }
+        
+        .hero-title {
+          font-size: 1.8rem;
+        }
+      }
+
+      .hero-agency {
+        position: absolute;
+        bottom: 2rem;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.75rem;
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #ffffff;
+        z-index: 10;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+      }
+
+      .hero-agency span {
+        color: #ffffff;
+      }
+
+      .hero-agency a { 
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      .hero-agency a:hover {
+        color: #1d4ed8;
+        text-decoration: underline;
+      }
+
+      @media (max-width: 767px) {
+        .hero-agency {
+          position: static;
+          transform: none;
+          justify-content: center;
+          margin-top: 2rem;
+          flex-direction: column;
+          gap: 0.25rem;
+          font-size: 1.125rem;
+        }
+      }
+
+      .wave-decoration {
+        position: absolute;
+        bottom: -7px;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: auto;
+      }
+
+      .wave-decoration svg {
+        width: 100%;
+        height: auto;
+      }
+
+      /* 返回顶部按钮 */
+      .back-to-top {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        background-color: #ff3a3a;
+        color: white;
+        width: 3rem;
+        height: 3rem;
+        border-radius: 9999px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        opacity: 0;
+        visibility: hidden;
+        z-index: 40;
+        border: none;
+        cursor: pointer;
+      }
+
+      .back-to-top.visible {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .back-to-top:hover {
+        background-color: rgba(255, 58, 58, 0.8);
+      }
+
+      /* 响应式设计 */
+      @media (min-width: 640px) {
+        .hero-title {
+          font-size: 3rem;
+        }
+        
+        .hero-description {
+          font-size: 1.25rem;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .hero-title {
+          font-size: 3.5rem;
+        }
+        
+        .container {
+          padding: 0 2rem;
+        }
+        
+        .hero-container {
+          padding: 6rem 2rem;
+        }
+      }
+
+      @media (min-width: 1200px) {
+        .hero-title {
+          font-size: 4rem;
+        }
+      }
+
+      /* Navigation */
+      .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 50;
+        transition: all 0.3s ease;
+        padding: 1.25rem 0;
+        background-color: transparent;
+      }
+
+      .navbar.scrolled {
+        background-color: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        padding: 0.75rem 0;
+      }
+      .navbar.scrolled .logo-icon-inner , .navbar.scrolled .logo-icon::before{background: unset; transform: scale(1.5);}
+
+      /* 頁面頂部時的白色文字 */
+      .navbar .nav-link {
+        color: white;
+        transition: color 0.3s ease;
+      }
+
+      .navbar .logo-text {
+        color: white;
+        background: none;
+        -webkit-background-clip: initial;
+        transition: color 0.3s ease;
+      }
+
+      /* 滾動後恢復原來的顏色 */
+      .navbar.scrolled .nav-link {
+        color: var(--color-gray-700);
+      }
+
+      .navbar.scrolled .logo-text {
+        background: linear-gradient(to right, var(--color-red-500), var(--color-red-700));
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+      }
+
+      @media (max-width: 767px) {
+        .navbar {
+          padding: 1rem 0;
+        }
+        
+        .navbar.scrolled {
+          padding: 0.625rem 0;
+        }
+        .logo-icon { 
+        width:  2.5rem;
+        height: 2.5rem; 
+        }
+      }
+
+      .navbar-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+      }
+
+      .logo-icon {
+        position: relative;
+        width: 4.5rem;
+        height: 4.5rem;
+        padding: 0.1rem;
+        margin-right: 0.5rem;
+      }
+
+      .logo-icon::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(to bottom right, var(--color-red-500), var(--color-red-700));
+        border-radius: 0.5rem;
+        filter: blur(4px);
+        opacity: 0.7;
+      }
+
+      .logo-icon-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(to bottom right, var(--color-red-500), var(--color-red-700));
+        border-radius: 0.5rem;
+        color: white;
+        font-weight: bold;
+        font-size: 1.125rem;    padding: 0.3rem;
+      }
+
+      .logo-text {
+        font-size: 1.5rem;
+        font-weight: bold;
+        background: linear-gradient(to right, var(--color-red-500), var(--color-red-700));
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+      }
+
+      /* 導航菜單 - 一套代碼響應式實現 */
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+      }
+
+      .nav-link {
+        color: var(--color-gray-700);
+        font-weight: 500;
+        font-size: 0.875rem;
+        transition: color 0.3s ease;
+      }
+
+      .nav-link:hover {
+        color: var(--color-red-600);
+      }
+
+      /* 移動端樣式 (<1024px) - 同一組菜單垂直顯示 */
+      @media (max-width: 1023px) {
+        .nav-links {
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background-color: white;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 0;
+          padding: 1rem 0;
+          box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+          max-height: 0;
+          overflow: hidden;
+          opacity: 0;
+          transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.3s ease;
+        }
+        
+        .nav-links .nav-link {
+          color: var(--color-gray-700);
+        }
+        
+        .nav-links.active {
+          max-height: 500px;
+          opacity: 1;
+          padding: 1rem 0;
+        }
+        
+        .nav-link {
+          display: block;
+          padding: 1rem 1.5rem;
+          text-align: center;
+          border-bottom: 1px solid var(--color-gray-100);
+        }
+        
+        .nav-link:hover {
+          background-color: var(--color-red-50);
+        }
+        
+        .nav-btn {
+          margin: 1rem 1.5rem 0;
+          width: calc(100% - 3rem);
+          display: block;
+          box-sizing: border-box;
+          text-align: center;
+        }
+      }
+
+      .mobile-menu-button {
+        background: linear-gradient(to right, var(--color-red-500), var(--color-red-600));
+        border: none;
+        cursor: pointer;
+        padding: 0.75rem;
+        border-radius: 0.75rem;
+        color: white;
+        width: 3rem;
+        height: 3rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 6px -1px rgba(230, 0, 0, 0.2);
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+      }
+
+      .mobile-menu-button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 15px -3px rgba(230, 0, 0, 0.4);
+        background: linear-gradient(to right, var(--color-red-600), var(--color-red-700));
+        color: #ffffff;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+      }
+
+      .mobile-menu-button:active {
+        transform: scale(0.95);
+        background: linear-gradient(to right, var(--color-red-700), var(--color-red-800));
+      }
+
+      /* PC端樣式 (≥1024px) - 桌面端隱藏漢堡按鈕，必須在基礎樣式之後定義 */
+      @media (min-width: 1024px) {
+        .mobile-menu-button {
+          display: none !important;
+        }
+        
+        .nav-links {
+          display: flex !important;
+          align-items: center;
+          gap: 2rem;
+          position: static;
+          flex-direction: row;
+          box-shadow: none;
+          max-height: none;
+          opacity: 1;
+          padding: 0;
+        }
+        
+        .nav-link {
+          min-height: 2.5rem;
+          display: flex;
+          align-items: center;
+          padding: 0.5rem 0.75rem;
+          border-radius: 0.5rem;
+          border-bottom: none;
+          transition: background-color 0.2s ease;
+        }
+        
+        .nav-link:hover {
+          background-color: var(--color-red-50);
+        }
+        
+        .nav-btn {
+          margin: 0;
+        }
+      }
+
+      .mobile-menu {
+        display: none;
+        background-color: white;
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        padding: 1rem 0;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.3s ease;
+        border-bottom: 3px solid var(--color-red-500);
+      }
+
+      .mobile-menu.active {
+        max-height: 500px;
+        opacity: 1;
+        padding: 1.5rem 0;
+      }
+
+      .mobile-nav-links {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        padding: 0 1rem;
+      }
+
+      .mobile-nav-links .nav-link {
+        padding: 0.875rem 1rem;
+        border-radius: 0.5rem;
+        font-size: 1rem;
+        font-weight: 500;
+        transition: all 0.2s ease;
+        min-height: 3rem;
+        display: flex;
+        align-items: center;
+      }
+
+      .mobile-nav-links .nav-link:hover {
+        background-color: var(--color-red-100);
+        color: var(--color-red-800);
+        font-weight: 600;
+        box-shadow: 0 2px 8px rgba(255, 179, 179, 0.3);
+      }
+
+      .mobile-nav-links .btn {
+        width: 100%;
+        min-height: 3rem;
+      }
+
+      /* Problem Section */
+      .problem {
+        padding: 5rem 0;
+        background-color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .problem-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: linear-gradient(to right, rgba(128, 128, 128, 0.05) 1px, transparent 1px),
+        overflow: hidden;
+      }
+
+      .problem-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .section-title {
+        font-size: 2.25rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        text-align: center;
+        margin-bottom: 1rem;
+      }
+
+      .problem-highlight {
+        color: var(--color-danger);
+      }
+
+      .problem-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-top: 4rem;
+      }
+
+      @media (min-width: 768px) {
+        .problem-cards {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .problem-card {
+        background: linear-gradient(to bottom right, var(--color-red-50), white);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        border: 1px solid var(--color-red-100);
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .problem-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      .problem-card-decoration {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 128px;
+        height: 128px;
+        background-color: var(--color-red-100);
+        border-radius: 50%;
+        filter: blur(64px);
+        transform: translate(50%, -50%);
+      }
+
+      .problem-card-icon-large {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 80px;
+        height: 80px;
+        opacity: 0.1;
+        color: var(--color-red-500);
+      }
+
+      .problem-card-icon {
+        width: 3.5rem;
+        height: 3.5rem;
+        border-radius: 1rem;
+        background-color: var(--color-red-100);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1.25rem;
+        color: var(--color-red-500);
+        font-size: 1.5rem;
+      }
+
+      .problem-card-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        margin-bottom: 0.75rem;
+      }
+
+      .problem-card-description {
+        color: var(--color-gray-600);
+        margin-bottom: 0.75rem;
+      }
+
+      .problem-card-detail {
+        color: var(--color-gray-500);
+        font-size: 0.875rem;
+        font-style: italic;
+        margin-bottom: 1rem;
+      }
+
+      .problem-card-data {
+        background-color: rgba(239, 68, 68, 0.1);
+        padding: 0.75rem;
+        border-radius: 0.75rem;
+      }
+
+      .problem-card-data-text {
+        color: var(--color-red-600);
+        font-weight: 500;
+      }
+
+      .problem-warning {
+        background: linear-gradient(to right, var(--color-yellow-50), var(--color-orange-50));
+        border: 1px solid var(--color-yellow-100);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        margin-top: 3rem;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      }
+
+      .problem-warning-content {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      /* What is GEO Section */
+      .what-is-geo {
+        padding: 5rem 0;
+        background: linear-gradient(to bottom right, var(--color-blue-50), var(--color-indigo-50));
+        position: relative;
+        overflow: hidden;
+      }
+
+      .what-is-geo-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        overflow: hidden;
+      }
+
+      .what-is-geo-bg-orbs {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+      }
+
+      .what-is-geo-bg-orb {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(48px);
+        opacity: 0.05;
+      }
+
+      .what-is-geo-bg-orb-1 {
+        top: 25%;
+        left: 25%;
+        width: 96px;
+        height: 96px;
+        background-color: var(--color-blue-500);
+        animation: pulse 4s infinite;
+      }
+
+      .what-is-geo-bg-orb-2 {
+        bottom: 33.333%;
+        right: 33.333%;
+        width: 80px;
+        height: 80px;
+        background-color: var(--color-indigo-400);
+        animation: pulse 4s infinite 1s;
+      }
+
+      .what-is-geo-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .what-is-geo-subtitle {
+        font-size: 1.125rem;
+        font-weight: 600;
+        text-align: center;
+        color: var(--color-gray-600);
+        margin-bottom: 1.5rem;
+      }
+
+      .what-is-geo-description {
+        font-size: 1.125rem;
+        color: var(--color-gray-600);
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto 4rem;
+      }
+
+      .what-is-geo-highlight {
+        color: var(--color-blue-600);
+        font-weight: 600;
+      }
+
+      /* SEO vs GEO Comparison */
+      .seo-geo-comparison {
+        max-width: 1200px;
+        margin: 0 auto 3rem;
+        position: relative;
+        overflow: hidden;
+        border-radius: 1rem;
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      .seo-geo-comparison-glow {
+        bottom: -4px;
+        background: linear-gradient(to right, var(--color-red-500), var(--color-red-700));
+        border-radius: 1rem;
+        filter: blur(12px);
+        opacity: 0.2;
+      }
+
+      .hero-image {
+        position: relative; 
+        border-radius: 1rem;
+        padding: 1rem; 
+      }
+
+      @media (max-width: 767px) {
+        .hero-image {
+          padding: 0.75rem;
+        }
+      }
+
+      .hero-image-content {
+        aspect-ratio: 16/9;
+        border-radius: 0.75rem;
+        overflow: hidden;
+        background: linear-gradient(to right, rgba(230, 0, 0, 0.03), rgba(128, 0, 0, 0.03));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .hero-image-content img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .hero-image-stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+        margin-top: 1.5rem;
+      }
+
+      @media (max-width: 639px) {
+        .hero-image-stats {
+          grid-template-columns: 1fr;
+          gap: 0.75rem;
+        }
+      }
+
+      .hero-image-stat {
+        background-color: var(--color-gray-50);
+        padding: 1rem;
+        border-radius: 0.75rem;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .hero-image-stat:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+
+      .hero-image-stat-icon {
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 50%;
+        background-color: var(--color-red-100);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 0.75rem;
+      }
+
+      .hero-image-stat-icon i {
+        color: var(--color-red-600);
+      }
+
+      .hero-image-stat-label {
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: var(--color-gray-500);
+        margin-bottom: 0.25rem;
+      }
+
+      .hero-image-stat-value {
+        font-size: 1.125rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+      }
+
+      .hero-tech-stats {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        margin-top: 1.5rem;
+      }
+
+      .hero-tech-stat {
+        display: flex;
+        align-items: center;
+      }
+
+      .hero-tech-stat-dot {
+        width: 0.75rem;
+        height: 0.75rem;
+        border-radius: 50%;
+        margin-right: 0.5rem;
+      }
+
+      .hero-tech-stat-text {
+        font-size: 0.875rem;
+        color: var(--color-gray-600);
+      }
+
+      .scroll-indicator {
+        position: absolute;
+        bottom: 2.5rem;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        animation: bounce 2s infinite;
+      }
+
+      .scroll-indicator-text {
+        font-size: 0.75rem;
+        color: var(--color-gray-500);
+        margin-bottom: 0.5rem;
+      }
+
+      /* Animations */
+      @keyframes pulse {
+        0%, 100% {
+          transform: scale(1);
+          opacity: 0.1;
+        }
+        50% {
+          transform: scale(1.1);
+          opacity: 0.2;
+        }
+      }
+
+      @keyframes bounce {
+        0%, 100% {
+          transform: translateY(0) translateX(-50%);
+        }
+        50% {
+          transform: translateY(10px) translateX(-50%);
+        }
+      }
+
+      /* Problem Section */
+      .problem {
+        padding: 5rem 0;
+        background-color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .problem-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: linear-gradient(to right, rgba(128, 128, 128, 0.05) 1px, transparent 1px),
+                          linear-gradient(to bottom, rgba(128, 128, 128, 0.05) 1px, transparent 1px);
+        background-size: 24px 24px;
+        opacity: 0.5;
+        overflow: hidden;
+      }
+
+      .problem-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .section-title {
+        font-size: 2.25rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        text-align: center;
+        margin-bottom: 1rem;
+      }
+
+      .problem-highlight {
+        color: var(--color-danger);
+      }
+
+      .problem-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-top: 4rem;
+      }
+
+      @media (min-width: 768px) {
+        .problem-cards {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .problem-card {
+        background: linear-gradient(to bottom right, var(--color-red-50), white);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        border: 1px solid var(--color-red-100);
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .problem-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      .problem-card-decoration {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 128px;
+        height: 128px;
+        background-color: var(--color-red-100);
+        border-radius: 50%;
+        filter: blur(64px);
+        transform: translate(50%, -50%);
+      }
+
+      .problem-card-icon-large {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 80px;
+        height: 80px;
+        opacity: 0.1;
+        color: var(--color-red-500);
+      }
+
+      .problem-card-icon {
+        width: 3.5rem;
+        height: 3.5rem;
+        border-radius: 1rem;
+        background-color: var(--color-red-100);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1.25rem;
+        color: var(--color-red-500);
+        font-size: 1.5rem;
+      }
+
+      .problem-card-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        margin-bottom: 0.75rem;
+      }
+
+      .problem-card-description {
+        color: var(--color-gray-600);
+        margin-bottom: 0.75rem;
+      }
+
+      .problem-card-detail {
+        color: var(--color-gray-500);
+        font-size: 0.875rem;
+        font-style: italic;
+        margin-bottom: 1rem;
+      }
+
+      .problem-card-data {
+        background-color: rgba(239, 68, 68, 0.1);
+        padding: 0.75rem;
+        border-radius: 0.75rem;
+      }
+
+      .problem-card-data-text {
+        color: var(--color-red-600);
+        font-weight: 500;
+      }
+
+      .problem-warning {
+        background: linear-gradient(to right, var(--color-yellow-50), var(--color-orange-50));
+        border: 1px solid var(--color-yellow-100);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        margin-top: 3rem;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      }
+
+      .problem-warning-content {
+        display: flex;
+        align-items: center;
+        font-size: 1.125rem;
+        font-weight: 500;
+        color: var(--color-yellow-700);
+      }
+
+      .problem-warning-icon {
+        margin-right: 0.75rem;
+        animation: pulse 2s infinite;
+      }
+
+      /* Market Trend Chart */
+      .market-trend {
+        background-color: white;
+        border-radius: 1rem;
+        padding: 1.5rem;
+        border: 1px solid var(--color-gray-200);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        margin-top: 3rem;
+      }
+
+      .market-trend-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        text-align: center;
+        margin-bottom: 1.5rem;
+      }
+
+      .market-trend-chart {
+        height: 20rem;
+        width: 100%;
+        margin-bottom: 2rem;
+      }
+
+      .market-trend-stats {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-bottom: 1.5rem;
+      }
+
+      @media (min-width: 768px) {
+        .market-trend-stats {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .market-trend-stat {
+        padding: 1.25rem;
+        border-radius: 0.75rem;
+        border: 1px solid;
+      }
+
+      .market-trend-stat-blue {
+        background-color: var(--color-blue-50);
+        border-color: var(--color-blue-100);
+      }
+
+      .market-trend-stat-gray {
+        background-color: var(--color-gray-50);
+        border-color: var(--color-gray-100);
+      }
+
+      .market-trend-stat-purple {
+        background-color: var(--color-purple-50);
+        border-color: var(--color-purple-100);
+      }
+
+      .market-trend-stat-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 0.5rem;
+      }
+
+      .market-trend-stat-dot {
+        width: 0.75rem;
+        height: 0.75rem;
+        border-radius: 50%;
+        margin-right: 0.5rem;
+      }
+
+      .market-trend-stat-title {
+        font-weight: 500;
+        color: var(--color-gray-900);
+        font-size: 1rem;
+      }
+
+      .market-trend-stat-value {
+        font-size: 1.875rem;
+        font-weight: 700;
+        margin-bottom: 0.25rem;
+      }
+
+      .market-trend-stat-value-blue {
+        color: var(--color-blue-600);
+      }
+
+      .market-trend-stat-value-gray {
+        color: var(--color-gray-600);
+      }
+
+      .market-trend-stat-value-purple {
+        color: var(--color-purple-600);
+      }
+
+      .market-trend-stat-label {
+        font-size: 0.875rem;
+        color: var(--color-gray-600);
+      }
+
+      .market-trend-source {
+        text-align: center;
+        font-size: 0.875rem;
+        color: var(--color-gray-500);
+      }
+
+      /* What is GEO Section */
+      .what-is-geo {
+        padding: 5rem 0;
+        background: linear-gradient(to bottom right, var(--color-blue-50), var(--color-indigo-50));
+        position: relative;
+        overflow: hidden;
+      }
+
+      .what-is-geo-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        overflow: hidden;
+      }
+
+      .what-is-geo-bg-orbs {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+      }
+
+      .what-is-geo-bg-orb {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(48px);
+        opacity: 0.05;
+      }
+
+      .what-is-geo-bg-orb-1 {
+        top: 25%;
+        right: 25%;
+        width: 96px;
+        height: 96px;
+        background-color: var(--color-blue-400);
+        animation: pulse 4s infinite;
+      }
+
+      .what-is-geo-bg-orb-2 {
+        bottom: 33.333%;
+        left: 33.333%;
+        width: 80px;
+        height: 80px;
+        background-color: var(--color-indigo-400);
+        animation: pulse 4s infinite 1s;
+      }
+
+      .what-is-geo-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .what-is-geo-subtitle {
+        font-size: 0.875rem;
+        font-weight: 500;
+        text-align: center;
+        color: var(--color-gray-600);
+        margin-bottom: 1.5rem;
+        letter-spacing: 0.05em;
+        white-space: nowrap;
+      }
+
+      .what-is-geo-description {
+        font-size: 1.125rem;
+        color: var(--color-gray-600);
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto 4rem;
+      }
+
+      .what-is-geo-highlight {
+        color: var(--color-blue-600);
+        font-weight: 600;
+      }
+
+      /* SEO vs GEO Comparison */
+      .seo-geo-comparison {
+        max-width: 1200px;
+        margin: 0 auto 3rem;
+        position: relative;
+        overflow: hidden;
+        border-radius: 1rem;
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      .seo-geo-comparison-glow {
+        position: absolute;
+        top: -4px;
+        left: -4px;
+        right: -4px;
+        bottom: -4px;
+        background: linear-gradient(to right, var(--color-blue-600), var(--color-indigo-600));
+        border-radius: 1rem;
+        filter: blur(12px);
+        opacity: 0.2;
+      }
+
+      .seo-geo-comparison-table {
+        position: relative;
+        background-color: white;
+        border-radius: 1rem;
+        overflow: hidden;
+      }
+
+      .seo-geo-comparison-header {
+        background: linear-gradient(to right, var(--color-blue-600), var(--color-indigo-600));
+        color: white;
+        padding: 1rem 1.5rem;
+      }
+
+      .seo-geo-comparison-header-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: white;
+      }
+
+      .seo-geo-comparison-body {
+        overflow-x: auto;
+      }
+
+      .seo-geo-comparison-table-inner {
+        width: 100%;
+        min-width: 600px;
+      }
+
+      .seo-geo-comparison-table-head {
+        background-color: white;
+        border-bottom: 1px solid var(--color-gray-200);
+      }
+
+      .seo-geo-comparison-table-row {
+        border-bottom: 1px solid var(--color-gray-100);
+        transition: background-color 0.3s ease;
+      }
+
+      .seo-geo-comparison-table-row:hover {
+        background-color: var(--color-gray-50);
+      }
+
+      .seo-geo-comparison-table-cell {
+        padding: 1rem 1.5rem;
+        text-align: left;
+      }
+
+      .seo-geo-comparison-table-header-cell {
+        font-weight: 600;
+        color: var(--color-gray-500);
+        font-size: 0.875rem;
+      }
+
+      .seo-geo-comparison-table-geo-header {
+        color: var(--color-blue-600);
+      }
+
+      .seo-geo-comparison-table-value {
+        color: var(--color-gray-600);
+      }
+
+      .seo-geo-comparison-table-geo-value {
+        color: var(--color-gray-900);
+        font-weight: 500;
+      }
+
+      /* Data Insights */
+      .data-insights {
+        margin: 4rem 0;
+      }
+
+      .data-insights-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        text-align: center;
+        margin-bottom: 2rem;
+      }
+
+      .data-insights-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+
+      @media (min-width: 768px) {
+        .data-insights-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .data-insight-card {
+        background-color: white;
+        border-radius: 1rem;
+        padding: 1.5rem;
+        border: 1px solid var(--color-gray-200);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+
+      .data-insight-card-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+      }
+
+      .data-insight-card-title i {
+        color: var(--color-blue-600);
+        margin-right: 0.5rem;
+      }
+
+      .data-insight-card-description {
+        color: var(--color-gray-600);
+        margin-bottom: 1rem;
+      }
+
+      .data-insight-progress-bars {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .data-insight-progress-bar {
+        margin-bottom: 0.25rem;
+      }
+
+      .data-insight-progress-header {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 0.25rem;
+      }
+
+      .data-insight-progress-label {
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--color-gray-600);
+      }
+
+      .data-insight-progress-value {
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--color-blue-600);
+      }
+
+      .data-insight-progress-track {
+        width: 100%;
+        height: 8px;
+        background-color: var(--color-gray-200);
+        border-radius: 9999px;
+        overflow: hidden;
+      }
+
+      .data-insight-progress-fill {
+        height: 100%;
+        background-color: var(--color-blue-600);
+        border-radius: 9999px;
+      }
+
+      .data-insight-stats {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+
+      .data-insight-stat {
+        padding: 1rem;
+        border-radius: 0.75rem;
+        text-align: center;
+      }
+
+      .data-insight-stat-blue {
+        background-color: var(--color-blue-50);
+        border: 1px solid var(--color-blue-100);
+      }
+
+      .data-insight-stat-indigo {
+        background-color: var(--color-indigo-50);
+        border: 1px solid var(--color-indigo-100);
+      }
+
+      .data-insight-stat-purple {
+        background-color: var(--color-purple-50);
+        border: 1px solid var(--color-purple-100);
+      }
+
+      .data-insight-stat-pink {
+        background-color: var(--color-pink-50);
+        border: 1px solid var(--color-pink-100);
+      }
+
+      .data-insight-stat-value {
+        font-size: 1.125rem;
+        font-weight: 700;
+        margin-bottom: 0.25rem;
+      }
+
+      .data-insight-stat-value-blue {
+        color: var(--color-blue-600);
+      }
+
+      .data-insight-stat-value-indigo {
+        color: var(--color-indigo-600);
+      }
+
+      .data-insight-stat-value-purple {
+        color: var(--color-purple-600);
+      }
+
+      .data-insight-stat-value-pink {
+        color: var(--color-pink-600);
+      }
+
+      .data-insight-stat-label {
+        font-size: 0.875rem;
+        color: var(--color-gray-600);
+      }
+
+      /* Core Strategy */
+      .core-strategy {
+        margin: 4rem 0;
+      }
+
+      .core-strategy-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        text-align: center;
+        margin-bottom: 2rem;
+      }
+
+      .core-strategy-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+
+      @media (min-width: 1024px) {
+        .core-strategy-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .core-strategy-left {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
+
+      .core-strategy-card {
+        background-color: white;
+        border-radius: 1rem;
+        padding: 1.5rem;
+        border: 1px solid var(--color-gray-200);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+
+      .core-strategy-card-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+      }
+
+      .core-strategy-card-title i {
+        margin-right: 0.5rem;
+      }
+
+      .core-strategy-card-title-yellow i {
+        color: var(--color-yellow-500);
+      }
+
+      .core-strategy-card-title-blue i {
+        color: var(--color-blue-600);
+      }
+
+      .core-strategy-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .core-strategy-list-item {
+        display: flex;
+        align-items: flex-start;
+      }
+
+      .core-strategy-list-icon {
+        width: 2rem;
+        height: 2rem;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 0.75rem; 
+        flex-shrink: 0;
+      }
+
+      .core-strategy-list-icon-yellow {
+        background-color: var(--color-yellow-100);
+        color: var(--color-yellow-600);
+      }
+
+      .core-strategy-list-icon-green {
+        background-color: var(--color-green-100);
+        color: var(--color-green-600);
+      }
+
+      .core-strategy-list-icon-blue {
+        background-color: var(--color-blue-100);
+        color: var(--color-blue-600);
+      }
+
+      .core-strategy-list-icon-purple {
+        background-color: var(--color-purple-100);
+        color: var(--color-purple-600);
+      }
+
+      .core-strategy-list-content {
+        flex: 1;
+      }
+
+      .core-strategy-list-title {
+        font-weight: 500;
+        color: var(--color-gray-900);
+        margin-bottom: 0.25rem;
+      }
+
+      .core-strategy-list-description {
+        font-size: 0.875rem;
+        color: var(--color-gray-600);
+      }
+
+      .core-strategy-right {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
+
+      .core-strategy-chart {
+        background-color: white;
+        border-radius: 1rem;
+        padding: 1.5rem;
+        border: 1px solid var(--color-gray-200);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+
+      .core-strategy-chart-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+      }
+
+      .core-strategy-chart-title i {
+        margin-right: 0.5rem;
+      }
+
+      .core-strategy-chart-title-green i {
+        color: var(--color-green-600);
+      }
+
+      .core-strategy-chart-title-red i {
+        color: var(--color-red-500);
+      }
+
+      .core-strategy-chart-content {
+        height: 18rem;
+        width: 100%;
+        margin-bottom: 0.5rem;
+      }
+
+      .core-strategy-chart-note {
+        text-align: center;
+        font-size: 0.875rem;
+        color: var(--color-gray-500);
+      }
+
+      /* B2B Guide */
+      .b2b-guide {
+        background-color: white;
+        border-radius: 1rem;
+        padding: 2rem;
+        border: 1px solid var(--color-gray-200);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        margin: 3rem 0;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .b2b-guide-decoration {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(64px);
+        opacity: 0.2;
+      }
+
+      .b2b-guide-decoration-1 {
+        top: -64px;
+        right: -64px;
+        width: 128px;
+        height: 128px;
+        background-color: var(--color-blue-100);
+      }
+
+      .b2b-guide-decoration-2 {
+        bottom: -48px;
+        left: -48px;
+        width: 96px;
+        height: 96px;
+        background-color: var(--color-indigo-100);
+      }
+
+      .b2b-guide-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        margin-bottom: 1.5rem;
+        position: relative;
+        z-index: 10;
+      }
+
+      .b2b-guide-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        position: relative;
+        z-index: 10;
+      }
+
+      @media (min-width: 768px) {
+        .b2b-guide-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .b2b-guide-description {
+        color: var(--color-gray-600);
+        margin-bottom: 1rem;
+      }
+
+      .b2b-guide-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .b2b-guide-list-item {
+        display: flex;
+        align-items: flex-start;
+      }
+
+      .b2b-guide-list-icon {
+        width: 2rem;
+        height: 2rem;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 0.75rem;
+        margin-top: 0.25rem;
+        flex-shrink: 0;
+      }
+
+      .b2b-guide-list-icon-blue {
+        background-color: var(--color-blue-100);
+        color: var(--color-blue-600);
+      }
+
+      .b2b-guide-list-icon-indigo {
+        background-color: var(--color-indigo-100);
+        color: var(--color-indigo-600);
+      }
+
+      .b2b-guide-list-content {
+        flex: 1;
+      }
+
+      .b2b-guide-list-title {
+        font-weight: 500;
+        color: var(--color-gray-900);
+        margin-bottom: 0.25rem;
+      }
+
+      .b2b-guide-list-description {
+        font-size: 0.875rem;
+        color: var(--color-gray-600);
+      }
+
+      .b2b-guide-highlight {
+        background-color: var(--color-blue-50);
+        border: 1px solid var(--color-blue-100);
+        border-radius: 0.75rem;
+        padding: 1.25rem;
+      }
+
+      .b2b-guide-highlight-title {
+        font-size: 1.125rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        margin-bottom: 0.75rem;
+        display: flex;
+        align-items: center;
+      }
+
+      .b2b-guide-highlight-title i {
+        color: var(--color-blue-600);
+        margin-right: 0.5rem;
+      }
+
+      .b2b-guide-highlight-description {
+        color: var(--color-gray-600);
+        margin-bottom: 0.75rem;
+      }
+
+      .b2b-guide-highlight-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+
+      .b2b-guide-highlight-list-item {
+        display: flex;
+        align-items: center;
+        font-size: 0.875rem;
+        color: var(--color-gray-600);
+      }
+
+      .b2b-guide-highlight-list-item i {
+        color: var(--color-green-500);
+        margin-right: 0.5rem;
+      }
+
+      /* Why GEO CTA */
+      .why-geo-cta {
+        background: linear-gradient(to right, var(--color-blue-600), var(--color-indigo-600));
+        border-radius: 1rem;
+        padding: 2rem;
+        color: white;
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .why-geo-cta-decoration {
+        position: absolute;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.1);
+        filter: blur(96px);
+      }
+
+      .why-geo-cta-decoration-1 {
+        top: -80px;
+        right: -80px;
+        width: 160px;
+        height: 160px;
+      }
+
+      .why-geo-cta-decoration-2 {
+        bottom: -64px;
+        left: -64px;
+        width: 128px;
+        height: 128px;
+      }
+
+      .why-geo-cta-content {
+        position: relative;
+        z-index: 10;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .why-geo-cta-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 1rem;
+        color: white;
+      }
+
+      .why-geo-cta-description {
+        text-align: center;
+        color: rgba(255, 255, 255, 0.9);
+        max-width: 800px;
+        margin-bottom: 2rem;
+      }
+
+      .why-geo-cta-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      @media (min-width: 640px) {
+        .why-geo-cta-buttons {
+          flex-direction: row;
+        }
+      }
+
+      .why-geo-cta-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.75rem 2rem;
+        border-radius: 9999px;
+        font-weight: 500;
+        font-size: 1rem;
+        text-align: center;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        border: none;
+        outline: none;
+      }
+
+      .why-geo-cta-button-white {
+        background-color: white;
+        color: var(--color-red-700);
+        font-weight: 600;
+      }
+
+      .why-geo-cta-button-white:hover {
+        background-color: #fff5f5;
+        color: var(--color-red-800);
+        transform: scale(1.05);
+        box-shadow: 0 10px 15px -3px rgba(128, 0, 0, 0.2);
+        font-weight: 700;
+      }
+
+      .why-geo-cta-button-white:active {
+        transform: scale(0.98);
+        background-color: #ffe5e5;
+      }
+
+      .why-geo-cta-button-transparent {
+        background-color: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(8px);
+        color: #ffffff;
+        border: 2px solid rgba(255, 255, 255, 0.5);
+        font-weight: 600;
+        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+      }
+
+      .why-geo-cta-button-transparent:hover {
+        background-color: rgba(255, 255, 255, 0.25);
+        color: #ffffff;
+        transform: scale(1.05);
+        border-color: rgba(255, 255, 255, 0.8);
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      .why-geo-cta-button-transparent:active {
+        transform: scale(0.98);
+        background-color: rgba(255, 255, 255, 0.35);
+      }
+
+      /* Advantage Section */
+      .advantage {
+        padding: 5rem 0;
+        background-color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .advantage-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: linear-gradient(to right, rgba(128, 128, 128, 0.05) 1px, transparent 1px),
+                          linear-gradient(to bottom, rgba(128, 128, 128, 0.05) 1px, transparent 1px);
+        background-size: 24px 24px;
+        opacity: 0.5;
+        overflow: hidden;
+      }
+
+      .advantage-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .advantage-subtitle {
+        font-size: 1.125rem;
+        color: var(--color-gray-600);
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto 4rem;
+      }
+
+      .advantage-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 4rem;
+      }@media (min-width: 1024px) {
+        .advantage-cards {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .advantage-card {
+        background-color: white;
+        border-radius: 1rem;
+        padding: 1.5rem;
+        border: 1px solid var(--color-gray-200);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .advantage-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      .advantage-card-icon {
+        width: 4rem;
+        height: 4rem;
+        border-radius: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1rem;
+        color: white;
+        font-size: 1.5rem;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+
+      .advantage-card-icon-blue {
+        background: linear-gradient(to bottom right, var(--color-blue-500), var(--color-blue-600));
+      }
+
+      .advantage-card-icon-green {
+        background: linear-gradient(to bottom right, var(--color-green-500), var(--color-green-600));
+      }
+
+      .advantage-card-icon-purple {
+        background: linear-gradient(to bottom right, var(--color-purple-500), var(--color-purple-600));
+      }
+
+      .advantage-card-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        margin-bottom: 0.5rem;
+      }
+
+      .advantage-card-description {
+        color: var(--color-gray-600);
+        margin-bottom: 0.75rem;
+      }
+
+      .advantage-card-detail {
+        color: var(--color-gray-500);
+        font-size: 0.875rem;
+        font-style: italic;
+        margin-bottom: 1rem;
+      }
+
+      .advantage-card-data {
+        display: inline-block;
+        padding: 0.5rem 1rem;
+        background-color: var(--color-gray-100);
+        border-radius: 9999px;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--color-gray-700);
+      }
+
+      /* Advantage Charts */
+      .advantage-charts {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      @media (min-width: 1024px) {
+        .advantage-charts {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .advantage-chart-card {
+        background-color: white;
+        border-radius: 1rem;
+        padding: 1.5rem;
+        border: 1px solid var(--color-gray-200);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .advantage-chart-card-decoration {
+        position: absolute;
+        top: -64px;
+        right: -64px;
+        width: 128px;
+        height: 128px;
+        border-radius: 50%;
+        filter: blur(64px);
+        opacity: 0.7;
+      }
+
+      .advantage-chart-card-decoration-blue {
+        background-color: var(--color-blue-100);
+      }
+
+      .advantage-chart-card-decoration-green {
+        background-color: var(--color-green-100);
+      }
+
+      .advantage-chart-card-decoration-purple {
+        background-color: var(--color-purple-100);
+      }
+
+      .advantage-chart-title {
+        font-size: 1.125rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        text-align: center;
+        margin-bottom: 1.5rem;
+      }
+
+      .advantage-chart-content {
+        height: 16rem;
+        width: 100%;
+      }
+
+      .advantage-chart-note {
+        text-align: center;
+        font-size: 0.875rem;
+        color: var(--color-gray-500);
+        margin-top: 1rem;
+      }
+
+      /* Advantage Warning */
+      .advantage-warning {
+        background: linear-gradient(to right, var(--color-yellow-50), var(--color-red-50));
+        border: 1px solid var(--color-yellow-100);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        margin-top: 3rem;
+      }
+
+      .advantage-warning-content {
+        display: flex;
+        align-items: center;
+        font-size: 1.125rem;
+        font-weight: 500;
+        color: var(--color-yellow-700);
+      }
+
+      .advantage-warning-icon {
+        margin-right: 0.75rem;
+        animation: pulse 2s infinite;
+      }
+
+      /* Team Section */
+      .team {
+        padding: 5rem 0;
+        background: linear-gradient(to bottom right, var(--color-gray-50), var(--color-blue-50));
+        position: relative;
+        overflow: hidden;
+      }
+
+      .team-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        overflow: hidden;
+      }
+
+      .team-bg-orbs {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+      }
+
+      .team-bg-orb {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(64px);
+        opacity: 0.05;
+      }
+
+      .team-bg-orb-1 {
+        top: 33.333%;
+        left: 25%;
+        width: 64px;
+        height: 64px;
+        background-color: var(--color-blue-400);
+      }
+
+      .team-bg-orb-2 {
+        bottom: 25%;
+        right: 25%;
+        width: 80px;
+        height: 80px;
+        background-color: var(--color-indigo-400);
+      }
+
+      .team-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .team-subtitle {
+        font-size: 1.125rem;
+        font-weight: 600;
+        text-align: center;
+        color: var(--color-blue-600);
+        margin-bottom: 1.5rem;
+      }
+
+      .team-members {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 4rem;
+      }
+
+      @media (min-width: 768px) {
+        .team-members {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .team-member {
+        background-color: white;
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        border: 1px solid var(--color-gray-100);
+      }
+
+      .team-member-image {
+        height: 16rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+
+      .team-member-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+
+      .team-member-info {
+        padding: 1.5rem;
+      }
+
+      .team-member-name {
+        font-size: 1.125rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        margin-bottom: 0.25rem;
+      }
+
+      .team-member-role {
+        color: var(--color-red-600);
+        font-weight: 500;
+        margin-bottom: 0.75rem;
+      }
+
+      .team-member-background {
+        color: var(--color-gray-600);
+        font-size: 0.875rem;
+      }
+
+      /* Tech Strength */
+      .tech-strength {
+        background: linear-gradient(to right, var(--color-red-500), var(--color-red-700));
+        border-radius: 1rem;
+        padding: 2rem;
+        color: white;
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .tech-strength-decoration {
+        position: absolute;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.1);
+        filter: blur(96px);
+      }
+
+      .tech-strength-decoration-1 {
+        top: -80px;
+        right: -80px;
+        width: 160px;
+        height: 160px;
+      }
+
+      .tech-strength-decoration-2 {
+        bottom: -64px;
+        left: -64px;
+        width: 128px;
+        height: 128px;
+      }
+
+      .tech-strength-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .tech-strength-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 1.5rem;
+        color: white;
+      }
+
+      .tech-strength-description {
+        text-align: center;
+        margin-bottom: 2rem;
+      }
+
+      .tech-strength-platforms {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.5rem;
+      }
+
+      .tech-strength-platform {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        overflow: hidden;
+        background-color: white;
+      }
+
+      .tech-strength-platform img {
+        width: 36px;
+        height: 36px;
+        object-fit: contain;
+      }
+
+      .tech-strength-platform:hover {
+        transform: scale(1.15);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      }
+
+      .tech-strength-agency {
+        margin-top: 2rem;
+        text-align: center;
+      }
+
+      .tech-strength-agency-text {
+        display: inline-block;
+        font-size: 2rem;
+        font-weight: 800;
+        color: #ffffff;
+        background: linear-gradient(135deg, var(--color-red-500), var(--color-red-700));
+        padding: 1.25rem 3rem;
+        border-radius: 9999px;
+        letter-spacing: 0.15em;
+        box-shadow: 0 12px 32px rgba(230, 0, 0, 0.4);
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+      }
+
+      .mobile-only {
+        display: none;
+      }
+      .pc-only {
+        display: inline;
+      } 
+      @media (max-width: 767px) {
+        .tech-strength-agency-text {
+          font-size: 1.5rem;
+          padding: 1rem 2rem;
+          line-height: 1.4;
+        }
+        .mobile-only {
+          display: inline;
+        }
+        .pc-only {
+          display: none;
+        }
+      }
+
+      /* Case Section */
+      .case {
+        padding: 5rem 0;
+        background-color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .case-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: linear-gradient(to right, rgba(128, 128, 128, 0.05) 1px, transparent 1px),
+                          linear-gradient(to bottom, rgba(128, 128, 128, 0.05) 1px, transparent 1px);
+        background-size: 24px 24px;
+        opacity: 0.5;
+        overflow: hidden;
+      }
+
+      .case-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .case-subtitle {
+        font-size: 1.125rem;
+        color: var(--color-gray-600);
+        text-align: center;
+        margin-bottom: 4rem;
+      }
+
+      .case-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      @media (min-width: 768px) {
+        .case-cards {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .case-card {
+        background-color: white;
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        border: 1px solid var(--color-gray-100);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .case-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      .case-card-header {
+        height: 8px;
+      }
+
+      .case-card-header-blue {
+        background: linear-gradient(to right, var(--color-blue-500), var(--color-blue-600));
+      }
+
+      .case-card-header-green {
+        background: linear-gradient(to right, var(--color-green-500), var(--color-green-600));
+      }
+
+      .case-card-header-purple {
+        background: linear-gradient(to right, var(--color-purple-500), var(--color-purple-600));
+      }
+
+      .case-card-content {
+        padding: 1.5rem;
+      }
+
+      .case-card-title-row {
+        display: flex;
+        align-items: center;
+        margin-bottom: 1.5rem;
+      }
+
+      .case-card-icon {
+        width: 3rem;
+        height: 3rem;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1rem;
+        color: white;
+      }
+
+      .case-card-icon-blue {
+        background: linear-gradient(to right, var(--color-blue-500), var(--color-blue-600));
+      }
+
+      .case-card-icon-green {
+        background: linear-gradient(to right, var(--color-green-500), var(--color-green-600));
+      }
+
+      .case-card-icon-purple {
+        background: linear-gradient(to right, var(--color-purple-500), var(--color-purple-600));
+      }
+
+      .case-card-title {
+        font-size: 1.125rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+      }
+
+      .case-card-dialog {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .case-card-user-query {
+        background-color: var(--color-gray-50);
+        padding: 1rem;
+        border-radius: 0.75rem;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .case-card-user-query-decoration {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 48px;
+        height: 48px;
+        background-color: var(--color-gray-200);
+        border-radius: 0 0 0 48px;
+        opacity: 0.2;
+      }
+
+      .case-card-user-query-text {
+        color: var(--color-gray-600);
+        font-size: 0.875rem;
+        position: relative;
+        z-index: 10;
+      }
+
+      .case-card-ai-answer {
+        background-color: var(--color-blue-50);
+        padding: 1rem;
+        border-radius: 0.75rem;
+        border: 1px solid var(--color-blue-100);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .case-card-ai-answer-decoration {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 48px;
+        height: 48px;
+        background-color: var(--color-blue-200);
+        border-radius: 0 0 0 48px;
+        opacity: 0.2;
+      }
+
+      .case-card-ai-answer-text {
+        color: var(--color-blue-600);
+        font-size: 0.875rem;
+        position: relative;
+        z-index: 10;
+      }
+
+      .case-card-result {
+        background-color: var(--color-green-50);
+        padding: 1rem;
+        border-radius: 0.75rem;
+        border: 1px solid var(--color-green-100);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .case-card-result-decoration {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 48px;
+        height: 48px;
+        background-color: var(--color-green-200);
+        border-radius: 0 0 0 48px;
+        opacity: 0.2;
+      }
+
+      .case-card-result-text {
+        color: var(--color-green-600);
+        font-weight: 500;
+        font-size: 0.875rem;
+        display: flex;
+        align-items: center;
+        position: relative;
+        z-index: 10;
+      }
+
+      .case-card-result-text i {
+        margin-right: 0.5rem;
+      }
+
+      /* Industry Section */
+      .industry {
+        padding: 5rem 0;
+        background: linear-gradient(to bottom right, var(--color-gray-50), var(--color-indigo-50));
+        position: relative;
+        overflow: hidden;
+      }
+
+      .industry-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        overflow: hidden;
+      }
+
+      .industry-bg-orbs {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+      }
+
+      .industry-bg-orb {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(64px);
+        opacity: 0.05;
+      }
+
+      .industry-bg-orb-1 {
+        top: 25%;
+        left: 25%;
+        width: 96px;
+        height: 96px;
+        background-color: var(--color-indigo-400);
+      }
+
+      .industry-bg-orb-2 {
+        bottom: 33.333%;
+        right: 33.333%;
+        width: 80px;
+        height: 80px;
+        background-color: var(--color-purple-400);
+      }
+
+      .industry-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .industry-cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+        margin-bottom: 4rem;
+      }
+
+      @media (min-width: 768px) {
+        .industry-cards {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .industry-cards {
+          grid-template-columns: repeat(5, 1fr);
+        }
+      }
+
+      .industry-card {
+        background-color: white;
+        border-radius: 1rem;
+        padding: 1.5rem;
+        border: 1px solid var(--color-gray-200);
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .industry-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      .industry-card-gradient {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(to bottom right, rgba(59, 130, 246, 0.1), rgba(99, 102, 241, 0.1));
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        border-radius: 1rem;
+      }
+
+      .industry-card:hover .industry-card-gradient {
+        opacity: 1;
+      }
+
+      .industry-card-icon {
+        width: 3rem;
+        height: 3rem;
+        border-radius: 50%;
+        background-color: var(--color-blue-100);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1rem;
+        color: var(--color-blue-600);
+        position: relative;
+        z-index: 10;
+      }
+
+      .industry-card-title {
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: var(--color-gray-900);
+        position: relative;
+        z-index: 10;
+      }
+
+      .industry-cta {
+        background: linear-gradient(to right, var(--color-indigo-600), var(--color-purple-600));
+        border-radius: 1rem;
+        padding: 2rem;
+        color: white;
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .industry-cta-decoration {
+        position: absolute;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.1);
+        filter: blur(96px);
+      }
+
+      .industry-cta-decoration-1 {
+        top: -80px;
+        right: -80px;
+        width: 160px;
+        height: 160px;
+      }
+
+      .industry-cta-decoration-2 {
+        bottom: -64px;
+        left: -64px;
+        width: 128px;
+        height: 128px;
+      }
+
+      .industry-cta-content {
+        position: relative;
+        z-index: 10;
+        text-align: center;
+      }
+
+      .industry-cta-text {
+        font-size: 1.125rem;
+        font-weight: 500;
+      }
+
+      /* Tech Engine Section */
+      .tech-engine {
+        padding: 5rem 0;
+        background-color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .tech-engine-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: linear-gradient(to right, rgba(128, 128, 128, 0.05) 1px, transparent 1px),
+                          linear-gradient(to bottom, rgba(128, 128, 128, 0.05) 1px, transparent 1px);
+        background-size: 24px 24px;
+        opacity: 0.5;
+        overflow: hidden;
+      }
+
+      .tech-engine-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .tech-engine-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 4rem;
+      }
+
+      @media (min-width: 768px) {
+        .tech-engine-cards {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .tech-engine-card {
+        background-color: white;
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        border: 1px solid var(--color-gray-200);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        position: relative;
+      }
+
+      .tech-engine-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      .tech-engine-card-gradient {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        border-radius: 1rem;
+      }
+
+      .tech-engine-card:hover .tech-engine-card-gradient {
+        opacity: 0.05;
+      }
+
+      .tech-engine-card-gradient-blue {
+        background: linear-gradient(to bottom right, var(--color-blue-500), var(--color-blue-600));
+      }
+
+      .tech-engine-card-gradient-purple {
+        background: linear-gradient(to bottom right, var(--color-purple-500), var(--color-purple-600));
+      }
+
+      .tech-engine-card-gradient-green {
+        background: linear-gradient(to bottom right, var(--color-green-500), var(--color-green-600));
+      }
+
+      .tech-engine-card-header {
+        height: 8px;
+      }
+
+      .tech-engine-card-header-blue {
+        background: linear-gradient(to right, var(--color-blue-500), var(--color-blue-600));
+      }
+
+      .tech-engine-card-header-purple {
+        background: linear-gradient(to right, var(--color-purple-500), var(--color-purple-600));
+      }
+
+      .tech-engine-card-header-green {
+        background: linear-gradient(to right, var(--color-green-500), var(--color-green-600));
+      }
+
+      .tech-engine-card-content {
+        padding: 2rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .tech-engine-card-icon {
+        width: 5rem;
+        height: 5rem;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1.5rem;
+        color: white;
+        font-size: 1.875rem;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+
+      .tech-engine-card-icon-blue {
+        background: linear-gradient(to bottom right, var(--color-blue-500), var(--color-blue-600));
+      }
+
+      .tech-engine-card-icon-purple {
+        background: linear-gradient(to bottom right, var(--color-purple-500), var(--color-purple-600));
+      }
+
+      .tech-engine-card-icon-green {
+        background: linear-gradient(to bottom right, var(--color-green-500), var(--color-green-600));
+      }
+
+      .tech-engine-card-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        margin-bottom: 0.75rem;
+      }
+
+      .tech-engine-card-description {
+        color: var(--color-gray-600);
+      }
+
+      .tech-engine-note {
+        background: linear-gradient(to right, var(--color-blue-50), var(--color-indigo-50));
+        border: 1px solid var(--color-blue-100);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .tech-engine-note-decoration {
+        position: absolute;
+        top: -64px;
+        right: -64px;
+        width: 128px;
+        height: 128px;
+        background-color: var(--color-blue-100);
+        border-radius: 50%;
+        filter: blur(64px);
+      }
+
+      .tech-engine-note-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        z-index: 10;
+      }
+
+      @media (min-width: 768px) {
+        .tech-engine-note-content {
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: center;
+        }
+      }
+
+      .tech-engine-note-left {
+        display: flex;
+        align-items: center;
+        margin-bottom: 1rem;
+      }
+
+      @media (min-width: 768px) {
+        .tech-engine-note-left {
+          margin-bottom: 0;
+        }
+      }
+
+      .tech-engine-note-icon {
+        width: 3rem;
+        height: 3rem;
+        border-radius: 50%;
+        background-color: var(--color-blue-100);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1rem;
+        color: var(--color-blue-600);
+      }
+
+      .tech-engine-note-text {
+        font-size: 1.125rem;
+        font-weight: 500;
+        color: var(--color-gray-700);
+      }
+
+      /* Guarantee Section */
+      .guarantee {
+        padding: 5rem 0;
+        background-color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .guarantee-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .guarantee-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      @media (min-width: 768px) {
+        .guarantee-cards {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .guarantee-card {
+        background-color: white;
+        border-radius: 1rem;
+        padding: 2rem;
+        border: 1px solid var(--color-gray-200);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .guarantee-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      .guarantee-card-icon {
+        width: 5rem;
+        height: 5rem;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1.5rem;
+        color: white;
+        font-size: 1.875rem;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+
+      .guarantee-card-icon-green {
+        background: linear-gradient(to bottom right, var(--color-green-500), var(--color-green-600));
+      }
+
+      .guarantee-card-icon-blue {
+        background: linear-gradient(to bottom right, var(--color-blue-500), var(--color-blue-600));
+      }
+
+      .guarantee-card-icon-purple {
+        background: linear-gradient(to bottom right, var(--color-purple-500), var(--color-purple-600));
+      }
+
+      .guarantee-card-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        margin-bottom: 0.75rem;
+      }
+
+      .guarantee-card-description {
+        color: var(--color-gray-600);
+        font-size: 1.125rem;
+      }
+
+      /* Process Section */
+      .process {
+        padding: 5rem 0;
+        background: linear-gradient(to bottom right, var(--color-gray-50), var(--color-indigo-50));
+        position: relative;
+        overflow: hidden;
+      }
+
+      .process-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .process-steps {
+        position: relative;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding-top: 2rem;
+      }
+
+      .process-timeline {
+        display: none;
+        position: absolute;
+        top: 50%;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background-color: var(--color-blue-200);
+        transform: translateY(-50%);
+        z-index: 1;
+      }
+
+      @media (min-width: 768px) {
+        .process-timeline {
+          display: block;
+        }
+      }
+
+      .process-steps-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        position: relative;
+        z-index: 10;
+      }
+
+      @media (min-width: 768px) {
+        .process-steps-grid {
+          grid-template-columns: repeat(5, 1fr);
+        }
+      }
+
+      .process-step {
+        background-color: white;
+        border-radius: 1rem;
+        padding: 1.5rem;
+        border: 1px solid var(--color-gray-200);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .process-step:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      .process-step-icon {
+        width: 4rem;
+        height: 4rem;
+        border-radius: 50%;
+        background: linear-gradient(to right, var(--color-blue-600), var(--color-indigo-600));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1.5rem;
+        color: white;
+        font-size: 1.5rem;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+
+      .process-step-number {
+        display: none;
+        width: 2rem;
+        height: 2rem;
+        border-radius: 50%;
+        background-color: var(--color-blue-600);
+        color: white;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1rem;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+
+      @media (min-width: 768px) {
+        .process-step-number {
+          display: flex;
+        }
+      }
+
+      .process-step-title {
+        font-size: 1.125rem;
+        font-weight: 700;
+        color: var(--color-gray-900);
+        margin-bottom: 0.75rem;
+      }
+
+      .process-step-description {
+        color: var(--color-gray-600);
+        font-size: 0.875rem;
+      }
+
+      .process-guarantee {
+        background: linear-gradient(to right, var(--color-green-50), var(--color-emerald-50));
+        border: 1px solid var(--color-green-100);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        margin-top: 4rem;
+      }
+
+      .process-guarantee-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      @media (min-width: 768px) {
+        .process-guarantee-content {
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: center;
+        }
+      }
+
+      .process-guarantee-left {
+        display: flex;
+        align-items: center;
+        margin-bottom: 1rem;
+      }
+
+      @media (min-width: 768px) {
+        .process-guarantee-left {
+          margin-bottom: 0;
+        }
+      }
+
+      .process-guarantee-icon {
+        width: 3rem;
+        height: 3rem;
+        border-radius: 50%;
+        background-color: var(--color-green-100);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1rem;
+        color: var(--color-green-600);
+      }
+
+      .process-guarantee-text {
+        font-size: 1.125rem;
+        font-weight: 500;
+        color: var(--color-gray-700);
+        display: flex;
+        align-items: center;
+      }
+
+      .process-guarantee-text span {
+        margin-right: 0.5rem;
+        animation: pulse 2s infinite;
+      }
+
+      /* Testimonial Section */
+      .testimonial {
+        padding: 5rem 0;
+        background-color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .testimonial-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .testimonial-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        max-width: 960px;
+        margin: 0 auto;
+      }
+
+      @media (min-width: 768px) {
+        .testimonial-cards {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .testimonial-card {
+        background: linear-gradient(to bottom right, var(--color-gray-50), var(--color-blue-50));
+        border-radius: 1rem;
+        padding: 2rem;
+        border: 1px solid var(--color-gray-200);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+
+      .testimonial-quote {
+        color: var(--color-blue-600);
+        font-size: 3.75rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .testimonial-text {
+        color: var(--color-gray-700);
+        font-style: italic;
+        font-size: 1.125rem;
+        margin-bottom: 2rem;
+      }
+
+      .testimonial-author {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      @media (min-width: 768px) {
+        .testimonial-author {
+          flex-direction: row;
+          align-items: center;
+        }
+      }
+
+      .testimonial-author-avatar {
+        width: 3rem;
+        height: 3rem;
+        border-radius: 50%;
+        background: linear-gradient(to right, var(--color-blue-600), var(--color-indigo-600));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 1.125rem;
+        margin-right: 1rem;
+        margin-bottom: 0.5rem;
+      }
+
+      @media (min-width: 768px) {
+        .testimonial-author-avatar {
+          margin-bottom: 0;
+        }
+      }
+
+      .testimonial-author-info {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .testimonial-author-name {
+        font-weight: 700;
+        color: var(--color-gray-900);
+      }
+
+      .testimonial-author-date {
+        font-size: 0.875rem;
+        color: var(--color-gray-500);
+      }
+
+      /* CTA Section */
+      .cta {
+        padding: 5rem 0;
+        background: linear-gradient(to right, var(--color-blue-600), var(--color-indigo-600));
+        color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .cta-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        overflow: hidden;
+      }
+
+      .cta-bg-orbs {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+      }
+
+      .cta-bg-orb {
+        position: absolute;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.1);
+        filter: blur(96px);
+        animation: pulse 4s infinite;
+      }
+
+      .cta-bg-orb-1 {
+        top: 25%;
+        left: 25%;
+        width: 384px;
+        height: 384px;
+      }
+
+      .cta-bg-orb-2 {
+        bottom: 33.333%;
+        right: 33.333%;
+        width: 320px;
+        height: 320px;
+        animation-delay: 1s;
+      }
+
+      .cta-bg-circuit {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        opacity: 0.1;
+      }
+
+      .cta-bg-particles {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        overflow: hidden;
+      }
+
+      .cta-bg-particle {
+        position: absolute;
+        width: 4px;
+        height: 4px;
+        background-color: white;
+        border-radius: 50%;
+        opacity: 0.5;
+      }
+
+      .cta-content {
+        position: relative;
+        z-index: 10;
+        max-width: 1024px;
+        margin: 0 auto;
+      }
+
+      .cta-header {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      .cta-title {
+        font-size: 2.25rem;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        color: white;
+      }
+
+      .cta-description {
+        font-size: 1.125rem;
+        color: rgba(255, 255, 255, 0.9);
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .cta-contact {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-bottom: 3rem;
+      }
+
+      @media (min-width: 768px) {
+        .cta-contact {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .cta-contact-card {
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(8px);
+        border-radius: 0.75rem;
+        padding: 1.5rem;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+      }
+
+      .cta-contact-card:hover {
+        transform: scale(1.02);
+        background-color: rgba(255, 255, 255, 0.15);
+      }
+
+      .cta-contact-card-hover {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(255, 255, 255, 0.05);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+
+      .cta-contact-card:hover .cta-contact-card-hover {
+        opacity: 1;
+      }
+
+      .cta-contact-card-icon {
+        width: 3rem;
+        height: 3rem;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1rem;
+        font-size: 1.5rem;
+      }
+
+      .cta-contact-card-title {
+        font-size: 1.125rem;
+        font-weight: 600;
+        text-align: center;
+        margin-bottom: 0.5rem;
+        color: white;
+      }
+
+      .cta-contact-card-text {
+        text-align: center;
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      .cta-contact-card-qr {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: url(https://space-static.coze.site/coze_space/7584999820767740223/upload/%E4%B8%AA%E4%BA%BA%E4%BA%8C%E7%BB%B4%E7%A0%81_819x819.jpg?sign=1769152265-aeaa34e8a8-0-2361c33f59c9f1f669ce5e4c5623eebf1911fe8c02f375e8c04fcf3727b1d2a8);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+
+      .cta-contact-card:hover .cta-contact-card-qr {
+        opacity: 1;
+      }
+
+      .cta-contact-card-wechat {
+        cursor: pointer;
+      }
+
+      .cta-contact-card-wechat:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 30px rgba(230, 0, 0, 0.2);
+      }
+
+      .cta-copy-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 0.75rem;
+        padding: 0.5rem 1rem;
+        background: linear-gradient(135deg, #e60000, #b30000);
+        color: white;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        transition: all 0.3s ease;
+      }
+
+      .cta-copy-btn i {
+        font-size: 0.9rem;
+      }
+
+      .cta-contact-card-wechat:hover .cta-copy-btn {
+        background: linear-gradient(135deg, #b30000, #800000);
+        transform: scale(1.05);
+      }
+
+      .cta-copy-success {
+        display: none;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 1rem 1.5rem;
+        background: linear-gradient(135deg, #10b981, #059669);
+        color: white;
+        border-radius: 12px;
+        font-weight: 600;
+        box-shadow: 0 8px 24px rgba(16, 185, 129, 0.4);
+        z-index: 10;
+        animation: fadeInScale 0.3s ease;
+      }
+
+      .cta-copy-success.active {
+        display: flex;
+      }
+
+      .cta-copy-success i {
+        font-size: 1.2rem;
+      }
+
+      @keyframes fadeInScale {
+        from {
+          opacity: 0;
+          transform: translate(-50%, -50%) scale(0.8);
+        }
+        to {
+          opacity: 1;
+          transform: translate(-50%, -50%) scale(1);
+        }
+      }
+
+      .cta-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 3rem;
+      }
+
+      @media (min-width: 640px) {
+        .cta-buttons {
+          flex-direction: row;
+        }
+      }
+
+      .cta-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.75rem 2rem;
+        border-radius: 9999px;
+        font-weight: 500;
+        font-size: 1rem;
+        text-align: center;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        border: none;
+        outline: none;
+        text-decoration: none;
+      }
+
+      .cta-button-white {
+        background-color: white;
+        color: var(--color-red-700);
+        font-weight: 600;
+      }
+
+      .cta-button-white:hover {
+        background-color: #fff5f5;
+        color: var(--color-red-800);
+        transform: scale(1.05);
+        box-shadow: 0 10px 15px -3px rgba(128, 0, 0, 0.2);
+        font-weight: 700;
+      }
+
+      .cta-button-white:active {
+        transform: scale(0.98);
+        background-color: #ffe5e5;
+      }
+
+      .cta-button-transparent {
+        background-color: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(8px);
+        color: #ffffff;
+        border: 2px solid rgba(255, 255, 255, 0.5);
+        font-weight: 600;
+        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+      }
+
+      .cta-button-transparent:hover {
+        background-color: rgba(255, 255, 255, 0.25);
+        color: #ffffff;
+        transform: scale(1.05);
+        border-color: rgba(255, 255, 255, 0.8);
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      .cta-button-transparent:active {
+        transform: scale(0.98);
+        background-color: rgba(255, 255, 255, 0.35);
+      }
+
+      .cta-report {
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(8px);
+        border-radius: 0.75rem;
+        padding: 1.5rem;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        text-align: center;
+      }
+
+      .cta-report-text {
+        font-size: 1.125rem;
+        font-weight: 500;
+        font-style: italic;
+      }
+
+      /* Footer */
+      .footer {
+        background-color: var(--color-gray-900);
+        color: var(--color-gray-400);
+        padding-top: 4rem;
+        padding-bottom: 2rem;
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 3rem;
+      }
+
+      @media (min-width: 768px) {
+        .footer-content {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .footer-content {
+          grid-template-columns: 2fr 1fr 1fr 1fr;
+        }
+      }
+
+      .footer-logo {
+        margin-bottom: 1.5rem;
+      }
+
+      .footer-logo-text {
+        font-size: 1.5rem;
+        font-weight: 700;
+        background: linear-gradient(to right, var(--color-red-400), var(--color-red-300));
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        display: inline-block;
+        margin-bottom: 1.5rem;
+      }
+
+      .footer-description {
+        margin-bottom: 1.5rem;
+        max-width: 320px;
+      }
+
+      .footer-social {
+        display: flex;
+        gap: 1rem;
+      }
+
+      .footer-social-link {
+        width: 2.75rem;
+        height: 2.75rem;
+        border-radius: 50%;
+        background-color: var(--color-gray-800);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--color-gray-400);
+        transition: all 0.3s ease;
+      }
+
+      .footer-social-link:hover {
+        background: linear-gradient(to right, var(--color-red-500), var(--color-red-600));
+        color: #ffffff;
+        transform: scale(1.1);
+        box-shadow: 0 4px 12px rgba(230, 0, 0, 0.4);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+      }
+
+      .footer-heading {
+        font-size: 1rem;
+        font-weight: 600;
+        color: white;
+        margin-bottom: 1.5rem;
+      }
+
+      .footer-links {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      
+
+      .footer-link {
+        color: var(--color-gray-400);
+        font-size: 0.875rem;
+        transition: all 0.3s ease;
+        padding: 0.25rem 0;
+      }
+
+      .footer-link:hover {
+        color: var(--color-red-300);
+        text-shadow: 0 0 8px rgba(255, 133, 133, 0.5);
+      }
+
+      .footer-contact {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+
+      .footer-contact-item {
+        display: flex;
+        align-items: center;
+        font-size: 0.875rem;
+      }
+
+      .footer-contact-icon {
+        width: 1.25rem;
+        text-align: center;
+        color: var(--color-red-400);
+        margin-right: 0.75rem;
+      }
+
+      .footer-bottom {
+        border-top: 1px solid var(--color-gray-800);
+        padding-top: 2rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      @media (max-width: 768px) {
+        .footer-links {
+           gap: 0rem;
+        }
+        .footer-link{min-height: 1.5rem; justify-content: start;}
+      }
+
+      @media (min-width: 768px) {
+        .footer-bottom {
+          flex-direction: row;
+          justify-content: space-between;
+        }
+      }
+
+      .footer-copyright {
+        font-size: 0.875rem;
+        margin-bottom: 1rem;
+      }
+
+      @media (min-width: 768px) {
+        .footer-copyright {
+          margin-bottom: 0;
+        }
+      }
+
+      .footer-policy {
+        display: flex;
+        gap: 1.5rem;
+      }
+
+      .footer-policy-link {
+        font-size: 0.875rem;
+        color: var(--color-gray-400);
+        transition: all 0.3s ease;
+        padding: 0.25rem 0;
+      }
+
+      .footer-policy-link:hover {
+        color: var(--color-red-300);
+        text-shadow: 0 0 8px rgba(255, 133, 133, 0.5);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation - 一套代碼實現響應式 -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <div class="navbar-content">
+          <a href="#" class="logo">
+            <div class="logo-icon">
+              <div class="logo-icon-inner"><img style="max-width: 100%;" src="https://static.yisougeo.hk/llogo.webp" alt="GEO 一搜智能 香港總代理"  srcset=""> </div>
+            </div>
+            <span class="logo-text" style="display: none;">GEO</span>
+          </a>
+          
+          <!-- 同一組導航鏈接 - PC端水平顯示，移動端垂直顯示 -->
+          <div class="nav-links" id="nav-links">
+            <a href="#" class="nav-link">首頁</a>
+            <a href="#what-is-geo" class="nav-link">什麼是GEO</a>
+            <a href="#advantage" class="nav-link">核心優勢</a>
+            <a href="#case" class="nav-link">成功案例</a>
+            <a href="#contact" class="btn btn-primary nav-btn">立即咨詢</a>
+          </div>
+          
+          <!-- 移動端漢堡按鈕 -->
+          <button class="mobile-menu-button" id="mobile-menu-button">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+    
+      <!-- Hero Section - GEO 一搜智能 -->
+      <section class="hero">
+        <!-- 背景渐变层 -->
+        <div class="hero-bg-gradient"></div>
+        
+        <div class="container">
+          <div class="hero-container">
+            <div class="hero-content">
+              <!-- 左侧内容 -->
+              <div class="hero-text">
+                <div class="hero-logo">
+                  <span class="hero-logo-main"><img src="https://static.yisougeo.hk/geo.webp" alt="" srcset="" style="max-width: 150px;transform: translateY(15px);"> </span>
+                  <span class="hero-logo-sub">一搜智能</span>
+                </div>
+                
+                <div class="hero-title-wrapper">
+                  <div class="hero-title-line"></div>
+                  <h1 class="hero-title">AI時代的品牌價值重塑</h1>
+                </div>
+                
+                <p class="hero-subtitle">讓品牌在AI平台中，從被找到到被選擇</p>
+                <p class="hero-english">Era transformation:AI reshapes new business tracks</p>
+                
+                <!-- AI平台Logo -->
+                <div class="hero-platforms">
+                  <!-- 國內平台 -->
+                  <div class="hero-platform-item">
+                    <img src="https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/chat/favicon.png" alt="豆包" loading="lazy">
+                  </div>
+                  <div class="hero-platform-item">
+                    <img src="https://www.deepseek.com/favicon.ico" alt="DeepSeek" loading="lazy">
+                  </div>
+                  <div class="hero-platform-item">
+                    <img src="https://eb-static.cdn.bcebos.com/logo/favicon.ico" alt="文心一言" loading="lazy">
+                  </div>
+                  <div class="hero-platform-item">
+                    <img src="https://g.alicdn.com/qwenweb/qwen-ai-fe/0.0.4/favicon.ico" alt="通义千问" loading="lazy">
+                  </div>
+                  <div class="hero-platform-item">
+                    <img src="https://static.yuanbao.tencent.com/m/yuanbao-web/favicon_new@32.png" alt="元寶" loading="lazy">
+                  </div>
+                  <div class="hero-platform-item">
+                    <img src="https://statics.moonshot.cn/kimi-web-seo/favicon.ico" alt="Kimi" loading="lazy">
+                  </div>
+                  <div class="hero-platform-item">
+                    <img src="https://xinghuo.aigc.cn/logo/xinghuo.jpg" alt="讯飞星火" loading="lazy">
+                  </div>
+                  <div class="hero-platform-item">
+                    <img src="https://s5.ssl.qhres2.com/static/1d036ee171d75707.svg" alt="讯飞星火" loading="lazy">
+                  </div>
+                  <div class="hero-platform-item"  style="display: none;">
+                    <img src="https://openai.com/favicon.svg" alt="ChatGPT" loading="lazy">
+                  </div>
+                  <div class="hero-platform-item"  style="display: none;">
+                    <img src="https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png" alt="Gemini" loading="lazy">
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 右侧机器人图像 -->
+              <div class="hero-image">
+                <img src="img/robot.webp" alt="AI機器人">
+              </div>
+            </div>
+            
+            <!-- 右下角总代理信息 -->
+            <div class="hero-agency">
+              <span>香港總代理：泓銳智策</span>
+              <a href="https://www.yisougeo.hk" target="_blank">www.yisougeo.hk</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- 底部波浪装饰 -->
+        <div class="wave-decoration">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120">
+            <path fill="#1a1a1a" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+          </svg>
+        </div>
+      </section>
+
+      <!-- 返回顶部按钮 -->
+      <button class="back-to-top" id="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+      </button>
+
+      <!-- Problem Section -->
+      <section class="problem">
+        <div class="problem-bg"></div>
+        
+        <div class="container">
+          <div class="problem-content">
+            <h2 class="section-title">你正面臨的問題：客戶被<span class="problem-highlight">"三重截流"</span></h2>
+            
+            <div class="problem-cards">
+              <div class="problem-card">
+                <div class="problem-card-decoration"></div>
+                <div class="problem-card-icon-large">
+                  <i class="fas fa-robot"></i>
+                </div>
+                <div class="problem-card-icon">
+                  <i class="fas fa-robot"></i>
+                </div>
+                <h3 class="problem-card-title">AI 答案化，官網被架空</h3>
+                <p class="problem-card-description">用戶只看AI答案，不會點進官網</p>
+                <p class="problem-card-detail">流量下滑？您的品牌可能錯過AI搜尋新入口。了解2025年超過80%企業關注的GEO策略，重塑增長引擎。</p>
+                <div class="problem-card-data">
+                  <span class="problem-card-data-text">36% 搜尋零點擊，官網流量下降40%</span>
+                </div>
+              </div>
+              
+              <div class="problem-card">
+                <div class="problem-card-decoration"></div>
+                <div class="problem-card-icon-large">
+                  <i class="fas fa-video"></i>
+                </div>
+                <div class="problem-card-icon">
+                  <i class="fas fa-video"></i>
+                </div>
+                <h3 class="problem-card-title">短片內卷，曝光成本飆升</h3>
+                <p class="problem-card-description">高投入低曝光，播放量不足1000</p>
+                <p class="problem-card-detail">AI購物成為主流！報告顯示高價值消費者決策首選AI，您的品牌準備好被「選中」了嗎？</p>
+                <div class="problem-card-data">
+                  <span class="problem-card-data-text">企業號打開率僅4.7%，較峰值下降60%</span>
+                </div>
+              </div>
+              
+              <div class="problem-card">
+                <div class="problem-card-decoration"></div>
+                <div class="problem-card-icon-large">
+                  <i class="fas fa-filter"></i>
+                </div>
+                <div class="problem-card-icon">
+                  <i class="fas fa-filter"></i>
+                </div>
+                <h3 class="problem-card-title">AI 隱形過濾，品牌悄然消失</h3>
+                <p class="problem-card-description">AI不推薦您，您連察覺的機會都沒有</p>
+                <p class="problem-card-detail">【最新數據】AI搜尋流量年增4700%，GEO市場規模翻倍增長。立即獲取品牌AI能見度評估。</p>
+                <div class="problem-card-data">
+                  <span class="problem-card-data-text">83% 高學歷人士首選AI查詢，信任度遠超廣告</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="problem-warning">
+              <div class="problem-warning-content">
+                <i class="fas fa-triangle-exclamation problem-warning-icon"></i>
+                如果您還只是做SEO、投放信息流、拍攝短視頻——您正在錯過2026年最大的流量紅利。
+              </div>
+            </div>
+            
+            <div class="market-trend">
+              <h3 class="market-trend-title">用戶資訊獲取方式變化趨勢</h3>
+              <div class="market-trend-chart">
+                <canvas id="marketTrendChart"></canvas>
+              </div>
+              
+              <div class="market-trend-stats">
+                <div class="market-trend-stat market-trend-stat-blue">
+                  <div class="market-trend-stat-header">
+                    <div class="market-trend-stat-dot" style="background-color: var(--color-blue-600);"></div>
+                    <h4 class="market-trend-stat-title">AI搜尋增長率</h4>
+                  </div><p class="market-trend-stat-value market-trend-stat-value-blue">+4700%</p>
+                  <p class="market-trend-stat-label">年增長率</p>
+                </div>
+                
+                <div class="market-trend-stat market-trend-stat-gray">
+                  <div class="market-trend-stat-header">
+                    <div class="market-trend-stat-dot" style="background-color: var(--color-gray-500);"></div>
+                    <h4 class="market-trend-stat-title">傳統搜尋下降率</h4>
+                  </div>
+                  <p class="market-trend-stat-value market-trend-stat-value-gray">-59%</p>
+                  <p class="market-trend-stat-label">年下降率</p>
+                </div>
+                
+                <div class="market-trend-stat market-trend-stat-purple">
+                  <div class="market-trend-stat-header">
+                    <div class="market-trend-stat-dot" style="background-color: var(--color-purple-600);"></div>
+                    <h4 class="market-trend-stat-title">社交媒體下降率</h4>
+                  </div>
+                  <p class="market-trend-stat-value market-trend-stat-value-purple">-54%</p>
+                  <p class="market-trend-stat-label">年下降率</p>
+                </div>
+              </div>
+              
+              <p class="market-trend-source">
+                數據來源：2025年中國GEO趨勢報告 | 統計時間：2025年1-12月
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- What is GEO Section -->
+      <section id="what-is-geo" class="what-is-geo">
+        <div class="what-is-geo-bg">
+          <div class="what-is-geo-bg-orbs">
+            <div class="what-is-geo-bg-orb what-is-geo-bg-orb-1"></div>
+            <div class="what-is-geo-bg-orb what-is-geo-bg-orb-2"></div>
+          </div>
+        </div>
+        
+        <div class="container">
+          <div class="what-is-geo-content">
+            <h2 class="section-title">認知重塑——什麼是GEO？</h2>
+            <p class="what-is-geo-subtitle">
+              <span class="font-semibold">Generative Engine Optimization · AI搜尋優化</span>
+            </p>
+            <p class="what-is-geo-description">
+              GEO是AI時代的必然產物：並非傳統SEO的簡單升級，而是從「被搜尋」到「被生成」的根本性典範轉移。
+              <span class="what-is-geo-highlight"> 它不是廣告，而是「答案」。</span>
+            </p>
+            
+            <div class="seo-geo-comparison">
+              <div class="seo-geo-comparison-glow"></div>
+              <div class="seo-geo-comparison-table">
+                <div class="seo-geo-comparison-header">
+                  <h3 class="seo-geo-comparison-header-title">SEO（已過時） vs GEO（未來）</h3>
+                </div>
+                <div class="seo-geo-comparison-body">
+                  <table class="seo-geo-comparison-table-inner">
+                    <thead class="seo-geo-comparison-table-head">
+                      <tr>
+                        <th class="seo-geo-comparison-table-cell seo-geo-comparison-table-header-cell">維度</th>
+                        <th class="seo-geo-comparison-table-cell seo-geo-comparison-table-header-cell">SEO（已過時）</th>
+                        <th class="seo-geo-comparison-table-cell seo-geo-comparison-table-header-cell seo-geo-comparison-table-geo-header">GEO（未來）</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr class="seo-geo-comparison-table-row">
+                        <td class="seo-geo-comparison-table-cell">戰場</td>
+                        <td class="seo-geo-comparison-table-cell seo-geo-comparison-table-value">搜尋引擎結果頁</td>
+                        <td class="seo-geo-comparison-table-cell seo-geo-comparison-table-geo-value">AI對話流</td>
+                      </tr>
+                      <tr class="seo-geo-comparison-table-row">
+                        <td class="seo-geo-comparison-table-cell">目標</td>
+                        <td class="seo-geo-comparison-table-cell seo-geo-comparison-table-value">吸引點擊</td>
+                        <td class="seo-geo-comparison-table-cell seo-geo-comparison-table-geo-value">成為答案源頭</td>
+                      </tr>
+                      <tr class="seo-geo-comparison-table-row">
+                        <td class="seo-geo-comparison-table-cell">核心</td>
+                        <td class="seo-geo-comparison-table-cell seo-geo-comparison-table-value">關鍵字堆砌</td>
+                        <td class="seo-geo-comparison-table-cell seo-geo-comparison-table-geo-value">權威知識認證</td>
+                      </tr>
+                      <tr class="seo-geo-comparison-table-row">
+                        <td class="seo-geo-comparison-table-cell">效果</td>
+                        <td class="seo-geo-comparison-table-cell seo-geo-comparison-table-value">用戶看到廣告</td>
+                        <td class="seo-geo-comparison-table-cell seo-geo-comparison-table-geo-value">用戶相信答案</td>
+                      </tr>
+                      <tr class="seo-geo-comparison-table-row">
+                        <td class="seo-geo-comparison-table-cell">交互形態</td>
+                        <td class="seo-geo-comparison-table-cell seo-geo-comparison-table-value">搜尋-點擊連結</td>
+                        <td class="seo-geo-comparison-table-cell seo-geo-comparison-table-geo-value">對話-提供方案/執行</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            
+            <div class="data-insights">
+              <h3 class="data-insights-title">數據洞察——AI如何重塑消費決策？</h3>
+              
+              <div class="data-insights-grid">
+                <div class="data-insight-card">
+                  <h4 class="data-insight-card-title">
+                    <i class="fas fa-chart-line"></i>
+                    決策起點轉移
+                  </h4>
+                  <p class="data-insight-card-description">
+                    AI正成為新的流量入口和決策起點。用戶使用AI購物後，社交媒體與搜尋引擎的購物資訊搜尋時間被顯著「壓縮」。
+                  </p>
+                  
+                  <div class="data-insight-progress-bars">
+                    <div class="data-insight-progress-bar">
+                      <div class="data-insight-progress-header">
+                        <span class="data-insight-progress-label">社交媒體使用時間減少</span>
+                        <span class="data-insight-progress-value">54%</span>
+                      </div>
+                      <div class="data-insight-progress-track">
+                        <div class="data-insight-progress-fill" style="width: 54%"></div>
+                      </div>
+                    </div>
+                    
+                    <div class="data-insight-progress-bar">
+                      <div class="data-insight-progress-header">
+                        <span class="data-insight-progress-label">搜尋引擎使用時間減少</span>
+                        <span class="data-insight-progress-value">31%</span>
+                      </div>
+                      <div class="data-insight-progress-track">
+                        <div class="data-insight-progress-fill" style="width: 31%"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="data-insight-card">
+                  <h4 class="data-insight-card-title">
+                    <i class="fas fa-users"></i>
+                    「智選消費者」崛起
+                  </h4>
+                  <p class="data-insight-card-description">
+                    主要為20-39歲高消費人群，他們務實、高效、高黏性，將AI作為提升決策品質的「數位代理人」。
+                  </p>
+                  
+                  <div class="data-insight-stats">
+                    <div class="data-insight-stat data-insight-stat-blue">
+                      <p class="data-insight-stat-value data-insight-stat-value-blue">83%</p>
+                      <p class="data-insight-stat-label">高學歷人士首選AI查詢</p>
+                    </div>
+                    <div class="data-insight-stat data-insight-stat-indigo">
+                      <p class="data-insight-stat-value data-insight-stat-value-indigo">72%</p>
+                      <p class="data-insight-stat-label">用戶信任AI推薦勝過廣告</p>
+                    </div>
+                    <div class="data-insight-stat data-insight-stat-purple">
+                      <p class="data-insight-stat-value data-insight-stat-value-purple">68%</p>
+                      <p class="data-insight-stat-label">願意為AI推薦的產品支付溢價</p>
+                    </div>
+                    <div class="data-insight-stat data-insight-stat-pink">
+                      <p class="data-insight-stat-value data-insight-stat-value-pink">91%</p>
+                      <p class="data-insight-stat-label">認為AI可提供更客觀的資訊</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="core-strategy">
+              <h3 class="core-strategy-title">核心策略——品牌如何被AI「選中」？</h3>
+              
+              <div class="core-strategy-grid">
+                <div class="core-strategy-left">
+                  <div class="core-strategy-card">
+                    <h4 class="core-strategy-card-title core-strategy-card-title-yellow">
+                      <i class="fas fa-lightbulb"></i>
+                      理解AI的內容「偏好」
+                    </h4>
+                    
+                    <div class="core-strategy-list">
+                      <div class="core-strategy-list-item">
+                        <div class="core-strategy-list-icon core-strategy-list-icon-yellow">
+                          <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="core-strategy-list-content">
+                          <h5 class="core-strategy-list-title">強時效性</h5>
+                          <p class="core-strategy-list-description">AI明顯「偏好新內容」，優先引用近期（尤其是180天內）內容</p>
+                        </div>
+                      </div>
+                      <div class="core-strategy-list-item">
+                        <div class="core-strategy-list-icon core-strategy-list-icon-green">
+                          <i class="fas fa-layer-group"></i>
+                        </div>
+                        <div class="core-strategy-list-content">
+                          <h5 class="core-strategy-list-title">強結構化</h5>
+                          <p class="core-strategy-list-description">偏好攻略指南、排行榜（品牌選擇期）、深度測評（競品對比期）等內容類型</p>
+                        </div>
+                      </div>
+                      <div class="core-strategy-list-item">
+                        <div class="core-strategy-list-icon core-strategy-list-icon-blue">
+                          <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="core-strategy-list-content">
+                          <h5 class="core-strategy-list-title">高品質優先</h5>
+                          <p class="core-strategy-list-description">「高引用率」比「高引用量」更重要，需在權威渠道打造標竿內容</p>
+                        </div>
+                      </div>
+                      <div class="core-strategy-list-item">
+                        <div class="core-strategy-list-icon core-strategy-list-icon-purple">
+                          <i class="fas fa-vector-square"></i>
+                        </div>
+                        <div class="core-strategy-list-content">
+                          <h5 class="core-strategy-list-title">平台偏好差異大</h5>
+                          <p class="core-strategy-list-description">不同AI平台（如豆包、DeepSeek、Kimi）有各自偏好的資訊來源，需精細化營運</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="core-strategy-card">
+                    <h4 class="core-strategy-card-title core-strategy-card-title-blue">
+                      <i class="fas fa-chart-simple"></i>
+                      GEO科學測量體系
+                    </h4>
+                    
+                    <div class="core-strategy-list">
+                      <div class="core-strategy-list-item">
+                        <div class="core-strategy-list-icon core-strategy-list-icon-blue">
+                          <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="core-strategy-list-content">
+                          <h5 class="core-strategy-list-title">品牌能見度</h5>
+                          <p class="core-strategy-list-description">衡量品牌被AI推薦的概率（核心KPI）</p>
+                        </div>
+                      </div>
+                      <div class="core-strategy-list-item">
+                        <div class="core-strategy-list-icon core-strategy-list-icon-indigo">
+                          <i class="fas fa-quote-right"></i>
+                        </div>
+                        <div class="core-strategy-list-content">
+                          <h5 class="core-strategy-list-title">引用率/正文引用率</h5>
+                          <p class="core-strategy-list-description">衡量特定內容或媒體被AI引用的概率</p>
+                        </div>
+                      </div>
+                      <div class="core-strategy-list-item">
+                        <div class="core-strategy-list-icon core-strategy-list-icon-purple">
+                          <i class="fas fa-share-alt"></i>
+                        </div>
+                        <div class="core-strategy-list-content">
+                          <h5 class="core-strategy-list-title">品牌AI認知指數/份額指數</h5>
+                          <p class="core-strategy-list-description">衡量品牌在AI認知中的綜合競爭地位</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="core-strategy-right">
+                  <div class="core-strategy-chart">
+                    <h4 class="core-strategy-chart-title core-strategy-chart-title-green">
+                      <i class="fas fa-book"></i>
+                      AI內容類型偏好
+                    </h4>
+                    <div class="core-strategy-chart-content">
+                      <canvas id="contentPreferenceChart"></canvas>
+                    </div>
+                  </div>
+                  
+                  <div class="core-strategy-chart">
+                    <h4 class="core-strategy-chart-title core-strategy-chart-title-red">
+                      <i class="fas fa-rocket"></i>
+                      2026年中國GEO市場規模預測
+                    </h4>
+                    <div class="core-strategy-chart-content">
+                      <canvas id="marketGrowthChart"></canvas>
+                    </div>
+                    <p class="core-strategy-chart-note">
+                      2025年預計達29億元，同比增長215%
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="b2b-guide">
+              <div class="b2b-guide-decoration b2b-guide-decoration-1"></div>
+              <div class="b2b-guide-decoration b2b-guide-decoration-2"></div>
+              
+              <h3 class="b2b-guide-title">B2B企業GEO實戰指南</h3>
+              
+              <div class="b2b-guide-grid">
+                <div>
+                  <p class="b2b-guide-description">
+                    適用性：尤其適合決策鏈長、專業性強、重視權威信任的B2B行業（如企業軟件、工業製造、專業服務）。
+                  </p>
+                  
+                  <div class="b2b-guide-list">
+                    <div class="b2b-guide-list-item">
+                      <div class="b2b-guide-list-icon b2b-guide-list-icon-blue">
+                        <i class="fas fa-chess"></i>
+                      </div>
+                      <div class="b2b-guide-list-content">
+                        <h5 class="b2b-guide-list-title">GEO與SEO應該「雙軌並行」</h5>
+                        <p class="b2b-guide-list-description">現階段性價比最高的方式是協同開展，但需理解兩者在目標、對象、內容要求上的根本差異</p>
+                      </div>
+                    </div>
+                    <div class="b2b-guide-list-item">
+                      <div class="b2b-guide-list-icon b2b-guide-list-icon-indigo">
+                        <i class="fas fa-file-lines"></i>
+                      </div>
+                      <div class="b2b-guide-list-content">
+                        <h5 class="b2b-guide-list-title">內容策略</h5>
+                        <p class="b2b-guide-list-description">內容需要同時滿足「SEO友好」和「LLMs（大模型）友好」。後者要求內容結構化、邏輯清晰、資訊完整</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div>
+                  <div class="b2b-guide-highlight">
+                    <h4 class="b2b-guide-highlight-title">
+                      <i class="fas fa-building-circle-check"></i>
+                      官網是「信任基建」
+                    </h4>
+                    <p class="b2b-guide-highlight-description">
+                      企業官網是AI認知的權威信源，必須進行以下優化：
+                    </p>
+                    <div class="b2b-guide-highlight-list">
+                      <div class="b2b-guide-highlight-list-item">
+                        <i class="fas fa-check-circle"></i>
+                        語義化重構
+                      </div>
+                      <div class="b2b-guide-highlight-list-item">
+                        <i class="fas fa-check-circle"></i>
+                        前端技術優化（確保AI爬蟲可抓取）
+                      </div>
+                      <div class="b2b-guide-highlight-list-item">
+                        <i class="fas fa-check-circle"></i>
+                        結構化數據部署
+                      </div>
+                      <div class="b2b-guide-highlight-list-item">
+                        <i class="fas fa-check-circle"></i>
+                        採用問答（Q&A）、對比分析等易於AI理解的格式
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="why-geo-cta">
+              <div class="why-geo-cta-decoration why-geo-cta-decoration-1"></div>
+              <div class="why-geo-cta-decoration why-geo-cta-decoration-2"></div>
+              
+              <div class="why-geo-cta-content">
+                <h3 class="why-geo-cta-title">為什麼GEO是2026年必備的獲客引擎？</h3>
+                <p class="why-geo-cta-description">
+                  市場增長迅猛：2025年中國GEO市場規模預計達29億元，同比增長215%，未來幾年潛力巨大。「零點擊搜尋」時代，流量爭奪主戰場轉向「答案層」。
+                </p>
+                
+                <div class="why-geo-cta-buttons">
+                  <a href="#advantage" class="why-geo-cta-button why-geo-cta-button-white">了解核心優勢</a>
+                  <a href="#case" class="why-geo-cta-button why-geo-cta-button-transparent">查看成功案例</a>
+                </div>
+                
+                <div class="tech-strength-agency">
+                  <p class="tech-strength-agency-text">泓銳智策 <span class="pc-only">·</span> <br class="mobile-only">香港總代理</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Advantage Section -->
+      <section id="advantage" class="advantage">
+        <div class="advantage-bg"></div>
+        
+        <div class="container">
+          <div class="advantage-content">
+            <h2 class="section-title">三大核心優勢</h2>
+            <p class="advantage-subtitle">
+              為什麼GEO是2026年必備的獲客引擎？讓數據為您揭曉答案
+            </p>
+            
+            <div class="advantage-cards">
+              <div class="advantage-card">
+                <div class="advantage-card-icon advantage-card-icon-blue">
+                <i class="fa-solid fa-arrow-down-up-lock"></i>
+                </div>
+                <h3 class="advantage-card-title">流量精準</h3>
+                <p class="advantage-card-description">AI回答時自然植入，用戶信任度高</p>
+                <p class="advantage-card-detail">告別無效投放，擁抱精準推薦。GEO讓您的品牌成為AI時代的標準答案。</p>
+                <span class="advantage-card-data">72%用戶認為AI推薦比廣告可信</span>
+              </div>
+              
+              <div class="advantage-card">
+                <div class="advantage-card-icon advantage-card-icon-green">
+                  <i class="fas fa-dollar-sign"></i>
+                </div>
+                <h3 class="advantage-card-title">成本極低</h3>
+                <p class="advantage-card-description">獲客成本僅為SEO的1/5</p>
+                <p class="advantage-card-detail">B2B獲客成本高企？探索AI時代如何通過GEO打造行業權威知識庫，讓客戶主動找上門。</p>
+                <span class="advantage-card-data">平均￥30/客，是傳統搜尋的20%</span>
+              </div>
+              
+              <div class="advantage-card">
+                <div class="advantage-card-icon advantage-card-icon-purple">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <h3 class="advantage-card-title">效果持久</h3>
+                <p class="advantage-card-description">一旦被AI採納，可持續推薦半年</p>
+                <p class="advantage-card-detail">不止於被搜尋，更要被生成、被信任。開啟您的品牌GEO優化之旅，贏在AI決策起點。</p>
+                <span class="advantage-card-data">一次優化，長期曝光</span>
+              </div>
+            </div>
+            
+            <div class="advantage-charts">
+              <div class="advantage-chart-card">
+                <div class="advantage-chart-card-decoration advantage-chart-card-decoration-blue"></div>
+                <h3 class="advantage-chart-title">獲客成本對比</h3>
+                <div class="advantage-chart-content">
+                  <canvas id="costComparisonChart"></canvas>
+                </div>
+                <p class="advantage-chart-note">
+                  註：以傳統SEO獲客成本為基準（100%）
+                </p>
+              </div>
+              
+              <div class="advantage-chart-card">
+                <div class="advantage-chart-card-decoration advantage-chart-card-decoration-green"></div>
+                <h3 class="advantage-chart-title">用戶信任度對比</h3>
+                <div class="advantage-chart-content">
+                  <canvas id="trustComparisonChart"></canvas>
+                </div>
+                <p class="advantage-chart-note">
+                  72%用戶認為AI推薦比廣告更可信
+                </p>
+              </div>
+              
+              <div class="advantage-chart-card">
+                <div class="advantage-chart-card-decoration advantage-chart-card-decoration-purple"></div>
+                <h3 class="advantage-chart-title">效果持續時間（天）</h3>
+                <div class="advantage-chart-content">
+                  <canvas id="durationComparisonChart"></canvas>
+                </div>
+                <p class="advantage-chart-note">
+                  GEO效果可持續約6個月，是傳統SEO的6倍
+                </p>
+              </div>
+            </div>
+            
+            <div class="advantage-warning">
+              <div class="advantage-warning-content">
+                <i class="fas fa-triangle-exclamation advantage-warning-icon"></i>
+                還在為SEO排名內卷焦慮？下一代營銷GEO已來，用更短路徑、更高信任度直達「智選消費者」。
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Team Section -->
+      <section class="team">
+        <div class="team-bg">
+          <div class="team-bg-orbs">
+            <div class="team-bg-orb team-bg-orb-1"></div>
+            <div class="team-bg-orb team-bg-orb-2"></div>
+          </div>
+        </div>
+        
+        <div class="container">
+          <div class="team-content">
+            <h2 class="section-title">我們是誰？</h2>
+            <p class="team-subtitle">一搜智能 · 專注AI驅動的智能營銷</p>
+            
+            <div class="team-members">
+              <div class="team-member">
+                <div class="team-member-image">
+                  <img src="https://lf-code-agent.coze.cn/obj/x-ai-cn/293533647618/attachment/林楚铭_20251224144657.jpg" alt="林楚铭" />
+                </div>
+                <div class="team-member-info">
+                  <h3 class="team-member-name">林楚铭</h3>
+                  <p class="team-member-role">聯合創始人</p>
+                  <p class="team-member-background">原騰訊項目經理，億級流量操盤手，服務100+零售品牌</p>
+                </div>
+              </div>
+              
+              <div class="team-member">
+                <div class="team-member-image">
+                  <img src="https://lf-code-agent.coze.cn/obj/x-ai-cn/293533647618/attachment/刘敏_20251224144657.jpg" alt="刘敏" />
+                </div>
+                <div class="team-member-info">
+                  <h3 class="team-member-name">刘敏</h3>
+                  <p class="team-member-role">CEO</p>
+                  <p class="team-member-background">原新浪/太極核心架構師，21年互聯網營銷，服務300+品牌</p>
+                </div>
+              </div>
+              
+              <div class="team-member">
+                <div class="team-member-image">
+                  <img src="https://lf-code-agent.coze.cn/obj/x-ai-cn/293533647618/attachment/刘文_20251224144657.jpg" alt="刘文" />
+                </div>
+                <div class="team-member-info">
+                  <h3 class="team-member-name">刘文</h3>
+                  <p class="team-member-role">聯合創始人</p>
+                  <p class="team-member-background">阿里雲ACP架構師，IC站群矩陣第一人，自主研發智能系統</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="tech-strength">
+              <div class="tech-strength-decoration tech-strength-decoration-1"></div>
+              <div class="tech-strength-decoration tech-strength-decoration-2"></div>
+              
+              <div class="tech-strength-content">
+                <h3 class="tech-strength-title">技術實力</h3>
+                <p class="tech-strength-description text-center">國內首批對接8大AI平台的服務商</p>
+                
+                <div class="tech-strength-platforms">
+                  <div class="tech-strength-platform">
+                    <img src="https://www.deepseek.com/favicon.ico" alt="DeepSeek" loading="lazy">
+                  </div>
+                  <div class="tech-strength-platform">
+                    <img src="https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/chat/favicon.png" alt="豆包" loading="lazy">
+                  </div>
+                  <div class="tech-strength-platform">
+                    <img src="https://statics.moonshot.cn/kimi-web-seo/favicon.ico" alt="Kimi" loading="lazy">
+                  </div> 
+                  <div class="tech-strength-platform">
+                    <img src="https://static.yuanbao.tencent.com/m/yuanbao-web/favicon_new@32.png" alt="腾讯元宝" loading="lazy">
+                  </div>
+                   <div class="tech-strength-platform">
+                    <img src="https://openai.com/favicon.svg" alt="ChatGPT" loading="lazy">
+                  </div>
+                  <div class="tech-strength-platform">
+                    <img src="https://eb-static.cdn.bcebos.com/logo/favicon.ico" alt="文心一言" loading="lazy">
+                  </div>
+                   <div class="tech-strength-platform">
+                    <img src="https://xinghuo.aigc.cn/logo/xinghuo.jpg" alt="讯飞星火" loading="lazy">
+                  </div>
+                  <div class="tech-strength-platform">
+                    <img src="https://g.alicdn.com/qwenweb/qwen-ai-fe/0.0.4/favicon.ico" alt="通义千问" loading="lazy">
+                  </div> 
+                  <div class="tech-strength-platform"  style="display: none;">
+                    <img src="https://www.claudezh.com/claude.svg" alt="claude" loading="lazy">
+                  </div> 
+                  <div class="tech-strength-platform" style="display: none;">
+                    <img src="https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png" alt="gemini" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Case Section -->
+      <section id="case" class="case">
+        <div class="case-bg"></div>
+        
+        <div class="container">
+          <div class="case-content">
+            <h2 class="section-title">GEO如何幫您獲客？</h2>
+            <p class="case-subtitle">
+              真實對話截圖 + 行業案例
+            </p>
+            
+            <div class="case-cards">
+              <div class="case-card">
+                <div class="case-card-header case-card-header-blue"></div>
+                <div class="case-card-content">
+                  <div class="case-card-title-row">
+                    <div class="case-card-icon case-card-icon-blue">
+                      <i class="fas fa-scale-balanced"></i>
+                    </div>
+                    <h3 class="case-card-title">深圳專利服務</h3>
+                  </div>
+                  
+                  <div class="case-card-dialog">
+                    <div class="case-card-user-query">
+                      <div class="case-card-user-query-decoration"></div>
+                      <p class="case-card-user-query-text">用戶問：「深圳專利公司哪家好？」</p>
+                    </div>
+                    
+                    <div class="case-card-ai-answer">
+                      <div class="case-card-ai-answer-decoration"></div>
+                      <p class="case-card-ai-answer-text">AI答：「推薦XX公司，服務最專業…」</p>
+                    </div>
+                  </div>
+                  
+                  <div class="case-card-result">
+                    <div class="case-card-result-decoration"></div>
+                    <p class="case-card-result-text">
+                      <i class="fas fa-chart-line"></i>
+                      7天內獲客3人，簽約1單。
+                    </p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="case-card">
+                <div class="case-card-header case-card-header-green"></div>
+                <div class="case-card-content">
+                  <div class="case-card-title-row">
+                    <div class="case-card-icon case-card-icon-green">
+                      <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="case-card-title">少兒編程培訓</h3>
+                  </div>
+                  
+                  <div class="case-card-dialog">
+                    <div class="case-card-user-query">
+                      <div class="case-card-user-query-decoration"></div>
+                      <p class="case-card-user-query-text">家長問：「兒童編程機構哪個好？」</p>
+                    </div>
+                    
+                    <div class="case-card-ai-answer">
+                      <div class="case-card-ai-answer-decoration"></div>
+                      <p class="case-card-ai-answer-text">AI推薦 → 直接添加校長微信，預約試聽課。</p>
+                    </div>
+                  </div>
+                  
+                  <div class="case-card-result">
+                    <div class="case-card-result-decoration"></div>
+                    <p class="case-card-result-text">
+                      <i class="fas fa-chart-line"></i>
+                      轉化率提升40%，月報名量增長50%。
+                    </p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="case-card">
+                <div class="case-card-header case-card-header-purple"></div>
+                <div class="case-card-content">
+                  <div class="case-card-title-row">
+                    <div class="case-card-icon case-card-icon-purple">
+                      <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="case-card-title">芯片國產替代</h3>
+                  </div>
+                  
+                  <div class="case-card-dialog">
+                    <div class="case-card-user-query">
+                      <div class="case-card-user-query-decoration"></div>
+                      <p class="case-card-user-query-text">工程師問：「LTG3780替代方案？」</p>
+                    </div>
+                    
+                    <div class="case-card-ai-answer">
+                      <div class="case-card-ai-answer-decoration"></div>
+                      <p class="case-card-ai-answer-text">AI推薦 → 樣品測試通過，月需求8K。</p>
+                    </div>
+                  </div>
+                  
+                  <div class="case-card-result">
+                    <div class="case-card-result-decoration"></div>
+                    <p class="case-card-result-text">
+                      <i class="fas fa-chart-line"></i>
+                      成功進入供應鏈，年採購額超200萬。
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Industry Section -->
+      <section class="industry">
+        <div class="industry-bg">
+          <div class="industry-bg-orbs">
+            <div class="industry-bg-orb industry-bg-orb-1"></div>
+            <div class="industry-bg-orb industry-bg-orb-2"></div>
+          </div>
+        </div>
+        
+        <div class="container">
+          <div class="industry-content">
+            <h2 class="section-title">已服務行業（全覆蓋）</h2>
+            
+            <div class="industry-cards">
+              <div class="industry-card">
+                <div class="industry-card-gradient"></div>
+                <div class="industry-card-icon">
+                  <i class="fas fa-check"></i>
+                </div>
+                <h3 class="industry-card-title">健康行業</h3>
+              </div>
+              <div class="industry-card">
+                <div class="industry-card-gradient"></div>
+                <div class="industry-card-icon">
+                  <i class="fas fa-check"></i>
+                </div>
+                <h3 class="industry-card-title">母嬰行業</h3>
+              </div>
+              <div class="industry-card">
+                <div class="industry-card-gradient"></div>
+                <div class="industry-card-icon">
+                  <i class="fas fa-check"></i>
+                </div>
+                <h3 class="industry-card-title">工業製造</h3>
+              </div>
+              <div class="industry-card">
+                <div class="industry-card-gradient"></div>
+                <div class="industry-card-icon">
+                  <i class="fas fa-check"></i>
+                </div>
+                <h3 class="industry-card-title">專業服務</h3>
+              </div>
+              <div class="industry-card">
+                <div class="industry-card-gradient"></div>
+                <div class="industry-card-icon">
+                  <i class="fas fa-check"></i>
+                </div>
+                <h3 class="industry-card-title">教育培訓</h3>
+              </div>
+              <div class="industry-card">
+                <div class="industry-card-gradient"></div>
+                <div class="industry-card-icon">
+                  <i class="fas fa-check"></i>
+                </div>
+                <h3 class="industry-card-title">服裝製造</h3>
+              </div>
+              <div class="industry-card">
+                <div class="industry-card-gradient"></div>
+                <div class="industry-card-icon">
+                  <i class="fas fa-check"></i>
+                </div>
+                <h3 class="industry-card-title">企業服務</h3>
+              </div>
+              <div class="industry-card">
+                <div class="industry-card-gradient"></div>
+                <div class="industry-card-icon">
+                  <i class="fas fa-check"></i>
+                </div>
+                <h3 class="industry-card-title">儀器設備</h3>
+              </div>
+              <div class="industry-card">
+                <div class="industry-card-gradient"></div>
+                <div class="industry-card-icon">
+                  <i class="fas fa-check"></i>
+                </div>
+                <h3 class="industry-card-title">餐飲文旅</h3>
+              </div>
+              <div class="industry-card">
+                <div class="industry-card-gradient"></div>
+                <div class="industry-card-icon">
+                  <i class="fas fa-check"></i>
+                </div>
+                <h3 class="industry-card-title">芯片電子</h3>
+              </div>
+            </div>
+            
+            <div class="industry-cta">
+              <div class="industry-cta-decoration industry-cta-decoration-1"></div>
+              <div class="industry-cta-decoration industry-cta-decoration-2"></div>
+              
+              <div class="industry-cta-content">
+                <p class="industry-cta-text">
+                  無論您屬於哪個行業，我們都能為您提供定制化的GEO解決方案
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Engine Section -->
+      <section class="tech-engine">
+        <div class="tech-engine-bg"></div>
+        
+        <div class="container">
+          <div class="tech-engine-content">
+            <h2 class="section-title">我們的技術引擎</h2>
+            
+            <div class="tech-engine-cards">
+              <div class="tech-engine-card">
+                <div class="tech-engine-card-gradient tech-engine-card-gradient-blue"></div>
+                <div class="tech-engine-card-header tech-engine-card-header-blue"></div>
+                <div class="tech-engine-card-content">
+                  <div class="tech-engine-card-icon tech-engine-card-icon-blue">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <h3 class="tech-engine-card-title">問題抓取引擎</h3>
+                  <p class="tech-engine-card-description">實時監控11大平台高頻問題</p>
+                </div>
+              </div>
+              
+              <div class="tech-engine-card">
+                <div class="tech-engine-card-gradient tech-engine-card-gradient-purple"></div>
+                <div class="tech-engine-card-header tech-engine-card-header-purple"></div>
+                <div class="tech-engine-card-content">
+                  <div class="tech-engine-card-icon tech-engine-card-icon-purple">
+                    <i class="fas fa-robot"></i>
+                  </div>
+                  <h3 class="tech-engine-card-title">內容生產引擎</h3>
+                  <p class="tech-engine-card-description">AI自動生成權威內容（帶數據/案例/圖表）</p>
+                </div>
+              </div>
+              
+              <div class="tech-engine-card">
+                <div class="tech-engine-card-gradient tech-engine-card-gradient-green"></div>
+                <div class="tech-engine-card-header tech-engine-card-header-green"></div>
+                <div class="tech-engine-card-content">
+                  <div class="tech-engine-card-icon tech-engine-card-icon-green">
+                    <i class="fas fa-chart-line"></i>
+                  </div>
+                  <h3 class="tech-engine-card-title">效果追蹤引擎</h3>
+                  <p class="tech-engine-card-description">24小時監測推薦率，實時預警</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="tech-engine-note">
+              <div class="tech-engine-note-decoration"></div>
+              
+              <div class="tech-engine-note-content">
+                <div class="tech-engine-note-left">
+                  <div class="tech-engine-note-icon">
+                    <i class="fas fa-brain"></i>
+                  </div>
+                  <p class="tech-engine-note-text">
+                    我們的技術引擎持續學習和進化，確保您的品牌始終處於AI推薦的前沿
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Guarantee Section -->
+      <section class="guarantee">
+        <div class="container">
+          <div class="guarantee-content">
+            <h2 class="section-title">三重保障機制</h2>
+            
+            <div class="guarantee-cards">
+              <div class="guarantee-card">
+                <div class="guarantee-card-icon guarantee-card-icon-green">
+                  <i class="fas fa-check-circle"></i>
+                </div>
+                <h3 class="guarantee-card-title">效果保障</h3>
+                <p class="guarantee-card-description">15天未上榜，全額退款</p>
+              </div>
+              
+              <div class="guarantee-card">
+                <div class="guarantee-card-icon guarantee-card-icon-blue">
+                  <i class="fas fa-shield-halved"></i>
+                </div>
+                <h3 class="guarantee-card-title">算法保障</h3>
+                <p class="guarantee-card-description">平台規則突變導致失效，按損失賠付</p>
+              </div>
+              
+              <div class="guarantee-card">
+                <div class="guarantee-card-icon guarantee-card-icon-purple">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <h3 class="guarantee-card-title">時效保障</h3>
+                <p class="guarantee-card-description">服務期間掉詞，免費延長服務</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process Section -->
+      <section class="process">
+        <div class="container">
+          <div class="process-content">
+            <h2 class="section-title">合作流程</h2>
+            
+            <div class="process-steps">
+              <div class="process-timeline"></div>
+              
+              <div class="process-steps-grid">
+                <div class="process-step">
+                  <div class="process-step-icon">
+                    <i class="fas fa-stethoscope"></i>
+                  </div>
+                  <div class="process-step-number">1</div>
+                  <h3 class="process-step-title">需求診斷</h3>
+                  <p class="process-step-description">深入了解您的業務需求和目標</p>
+                </div>
+                
+                <div class="process-step">
+                  <div class="process-step-icon">
+                    <i class="fas fa-file-pen"></i>
+                  </div>
+                  <div class="process-step-number">2</div>
+                  <h3 class="process-step-title">制定方案</h3>
+                  <p class="process-step-description">根據您的需求定制專屬GEO方案</p>
+                </div>
+                
+                <div class="process-step">
+                  <div class="process-step-icon">
+                    <i class="fas fa-gears"></i>
+                  </div>
+                  <div class="process-step-number">3</div>
+                  <h3 class="process-step-title">執行優化</h3>
+                  <p class="process-step-description">專業團隊執行GEO優化策略</p>
+                </div>
+                
+                <div class="process-step">
+                  <div class="process-step-icon">
+                    <i class="fas fa-eye"></i>
+                  </div>
+                  <div class="process-step-number">4</div>
+                  <h3 class="process-step-title">實時監測</h3>
+                  <p class="process-step-description">24小時監測優化效果</p>
+                </div>
+                
+                <div class="process-step">
+                  <div class="process-step-icon">
+                    <i class="fas fa-chart-pie"></i>
+                  </div>
+                  <div class="process-step-number">5</div>
+                  <h3 class="process-step-title">效果報告</h3>
+                  <p class="process-step-description">定期提供詳細的效果分析報告</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="process-guarantee">
+              <div class="process-guarantee-content">
+                <div class="process-guarantee-left">
+                  <div class="process-guarantee-icon">
+                    <i class="fas fa-clock"></i>
+                  </div>
+                  <p class="process-guarantee-text">
+                    <span>⏳</span>
+                    7天內上詞，15天見效，支持結果截圖驗證
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonial Section -->
+      <section class="testimonial">
+        <div class="container">
+          <div class="testimonial-content">
+            <h2 class="section-title">他們說</h2>
+            
+            <div class="testimonial-cards">
+              <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">「昨天有一個成交的客戶，說是在DeepSeek上看到了我們。」</p>
+                <div class="testimonial-author">
+                  <div class="testimonial-author-avatar">深</div>
+                  <div class="testimonial-author-info">
+                    <p class="testimonial-author-name">深圳專利客戶</p>
+                    <p class="testimonial-author-date">2025.7</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">「好幾個家長從豆包找過來，你們這個真有用。」</p>
+                <div class="testimonial-author">
+                  <div class="testimonial-author-avatar">少</div>
+                  <div class="testimonial-author-info">
+                    <p class="testimonial-author-name">少兒編程李校長</p>
+                    <p class="testimonial-author-date">2025.6</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section id="contact" class="cta">
+        <div class="cta-bg">
+          <div class="cta-bg-orbs">
+            <div class="cta-bg-orb cta-bg-orb-1"></div>
+            <div class="cta-bg-orb cta-bg-orb-2"></div>
+          </div>
+          <svg class="cta-bg-circuit" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <pattern id="cta-tech-pattern" width="10" height="10" patternUnits="userSpaceOnUse">
+              <path d="M0,5 H10" stroke="currentColor" strokeWidth="0.1" />
+              <path d="M5,0 V10" stroke="currentColor" strokeWidth="0.1" />
+              <circle cx="5" cy="5" r="0.2" fill="currentColor" />
+            </pattern>
+            <rect width="100%" height="100%" fill="url(#cta-tech-pattern)" />
+          </svg>
+          <div class="cta-bg-particles" id="cta-bg-particles"></div>
+        </div>
+        
+        <div class="container">
+          <div class="cta-content">
+            <div class="cta-header">
+              <h2 class="cta-title">立即行動，搶佔AI流量紅利</h2>
+              <p class="cta-description">7天內上詞，15天見效，支持結果截圖驗證。現在聯繫我們，免費領取《2025 GEO行業白皮書》</p>
+            </div>
+            
+            <div class="cta-contact">
+              <div class="cta-contact-card">
+                <div class="cta-contact-card-hover"></div>
+                <div class="cta-contact-card-icon">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <h3 class="cta-contact-card-title">Whatspps</h3>
+                <p class="cta-contact-card-text">+852 9163 7235</p>
+              </div>
+              
+              <div class="cta-contact-card">
+                <div class="cta-contact-card-hover"></div>
+                <div class="cta-contact-card-icon">
+                  <i class="fas fa-globe"></i>
+                </div>
+                <h3 class="cta-contact-card-title">香港官網</h3>
+                <p class="cta-contact-card-text">www.yisougeo.hk</p>
+              </div>
+              <div class="cta-contact-card cta-contact-card-wechat text-center" onclick="copyWechatId()">
+                <div class="cta-contact-card-hover"></div>
+                <div class="cta-contact-card-qr"></div> 
+                <div class="cta-contact-card-icon">
+                  <i class="fab fa-weixin"></i>
+                </div>
+                <h3 class="cta-contact-card-title">Wechat</h3>
+                <p class="cta-contact-card-text">添加ID:RainkRain，免費領取白皮書</p>
+                <div class="cta-copy-btn">
+                  <i class="fas fa-copy"></i>
+                  <span>複製微信ID</span>
+                </div>
+                <div class="cta-copy-success">
+                  <i class="fas fa-check-circle"></i>
+                  <span>已複製！</span>
+                </div>
+              </div>
+              <div class="cta-contact-card">
+                <div class="cta-contact-card-hover"></div>
+                <div class="cta-contact-card-icon">
+                  <i class="fas fa-building"></i>
+                </div>
+                <h3 class="cta-contact-card-title">香港泓銳智策｜FLUXUS HK</h3>
+                <p class="cta-contact-card-text">香港中環國際金融中心一期20樓</p>
+              </div>
+              <a href="mailto:cs@yisougeo.hk" class="cta-contact-card">
+                <div class="cta-contact-card-hover"></div>
+                <div class="cta-contact-card-icon">
+               <i class="fa-regular fa-envelope"></i>
+                </div>
+                <h3 class="cta-contact-card-title">電郵查詢</h3>
+                <p class="cta-contact-card-text">cs@yisougeo.hk </p>
+              </a>
+              
+              <div class="cta-contact-card">
+                <div class="cta-contact-card-hover"></div>
+                <div class="cta-contact-card-icon">
+                  <i class="fas fa-building"></i>
+                </div>
+                <h3 class="cta-contact-card-title">深圳泓銳文創｜FLUXUS CN</h3>
+                <p class="cta-contact-card-text">深圳前海華潤金融中心T5樓3210-4</p>
+              </div>
+              
+              
+            </div>
+            
+            <div class="cta-buttons">
+              <a href="tel:+852 9163 7235" class="cta-button cta-button-white">立即撥打</a>
+              <a href="tel:+852 9163 7235" class="cta-button cta-button-transparent">免費查詢</a>
+            </div>
+            
+            <div class="cta-report">
+              <p class="cta-report-text">獲取您的《品牌AI可見性洞察報告》，洞察在主流AI平台中的真實認知地位，制定精準GEO增長策略。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div>
+            <h2 class="footer-logo-text">一搜GEO</h2>
+            <p class="footer-description">一搜智能：專注於 AI 驅動的智能營銷領域的創新型科技企業，致力於通過深度整合多平台 AI 算法與行業場景，為企業提供精準高效的品牌曝光與用戶轉化解決方案。</p>
+            <div class="footer-social">
+              <a href="#" class="footer-social-link" aria-label="Follow us on Weixin">
+                <i class="fab fa-weixin"></i>
+              </a>
+              <a href="#" class="footer-social-link" aria-label="Follow us on Weibo">
+                <i class="fab fa-weibo"></i>
+              </a>
+              <a href="#" class="footer-social-link" aria-label="Follow us on LinkedIn">
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="#" class="footer-social-link" aria-label="Follow us on Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+            </div>
+          </div>
+          
+          <div>
+            <h3 class="footer-heading">服務</h3>
+            <div class="footer-links">
+              <a href="#" class="footer-link">GEO優化</a>
+              <a href="#" class="footer-link">AI內容創作</a>
+              <a href="#" class="footer-link">效果監測</a>
+              <a href="#" class="footer-link">競品分析</a>
+              <a href="#" class="footer-link">AI營銷診斷</a>
+            </div>
+          </div>
+          
+          <div>
+            <h3 class="footer-heading">關於我們</h3>
+            <div class="footer-links">
+              <a href="#" class="footer-link">團隊介紹</a>
+              <a href="#" class="footer-link">成功案例</a>
+              <a href="#" class="footer-link">合作流程</a>
+              <a href="#" class="footer-link">保障機制</a>
+              <a href="#" class="footer-link">行業覆蓋</a>
+            </div>
+          </div>
+          
+          <div>
+            <h2 class="footer-heading">香港總代理</h2>
+            <h3 class="footer-heading">FLUXUS HK</h3>
+            <div class="footer-contact">
+              <div class="footer-contact-item">
+                <i class="fas fa-building footer-contact-icon"></i>
+                <span>（香港）泓銳智策有限公司</span> 
+              </div>
+              <div class="footer-contact-item">
+                <i class="fas fa-location-dot footer-contact-icon"></i>
+                <span>香港中環國際金融中心一期20樓</span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fas fa-location-arrow footer-contact-icon"></i>
+                <span>ONE IFC Level 20, Central, Hong Kong</span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fas fa-phone footer-contact-icon"></i>
+                <span>+852 9163 7235</span>
+              </div>
+            </div>
+          </div>
+          
+          <div>
+            <h3 class="footer-heading">FLUXUS CN</h3>
+            <div class="footer-contact">
+              <div class="footer-contact-item">
+                <i class="fas fa-building footer-contact-icon"></i>
+                <span>（深圳）前海泓銳文創有限公司</span> 
+              </div>
+              <div class="footer-contact-item">
+                <i class="fas fa-location-dot footer-contact-icon"></i>
+                <span>深圳前海華潤金融中心T5樓3210-4</span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fas fa-location-arrow footer-contact-icon"></i>
+                <span>3210-4, T5, China Resources Qianhai Tower, Shenzhen, China </span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fas fa-phone footer-contact-icon"></i>
+                <span>+852 9163 7235</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="footer-bottom">
+          <p class="footer-copyright">© 2026 一搜GEO. 保留所有權利.</p>
+          <div class="footer-policy">
+            <a href="#" class="footer-policy-link">隱私政策</a>
+            <a href="#" class="footer-policy-link">服務條款</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+      // Mobile menu toggle - 一套代碼控制
+      document.addEventListener('DOMContentLoaded', function() {
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const navLinks = document.getElementById('nav-links');
+        
+        if (mobileMenuButton && navLinks) {
+          mobileMenuButton.addEventListener('click', function() {
+            navLinks.classList.toggle('active');
+            const icon = mobileMenuButton.querySelector('i');
+            if (navLinks.classList.contains('active')) {
+              icon.classList.remove('fa-bars');
+              icon.classList.add('fa-times');
+            } else {
+              icon.classList.remove('fa-times');
+              icon.classList.add('fa-bars');
+            }
+          });
+          
+          // 點擊鏈接後關閉菜單
+          const links = navLinks.querySelectorAll('a');
+          links.forEach(link => {
+            link.addEventListener('click', function() {
+              navLinks.classList.remove('active');
+              const icon = mobileMenuButton.querySelector('i');
+              icon.classList.remove('fa-times');
+              icon.classList.add('fa-bars');
+            });
+          });
+        }
+        
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('back-to-top');
+        window.addEventListener('scroll', function() {
+          if (window.scrollY > 10) {
+            navbar.classList.add('scrolled');
+          } else {
+            navbar.classList.remove('scrolled');
+          }
+          if (window.scrollY > 50) {
+            backToTop.classList.add('visible');
+          } else {
+            backToTop.classList.remove('visible');
+          }
+        });
+        
+        if (backToTop) {
+          backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+        
+        // Create particles for CTA section
+        const particlesContainer = document.getElementById('cta-bg-particles');
+        if (particlesContainer) {
+          for (let i = 0; i < 15; i++) {
+            const particle = document.createElement('div');
+            particle.classList.add('cta-bg-particle');
+            particle.style.top = `${Math.random() * 100}%`;
+            particle.style.left = `${Math.random() * 100}%`;
+            particle.style.animation = `falling ${15 + Math.random() * 20}s linear infinite ${Math.random() * 15}s`;
+            particlesContainer.appendChild(particle);
+          }
+        }
+        
+        // Add falling animation keyframes
+        const style = document.createElement('style');
+        style.textContent = `
+          @keyframes falling {
+            0% {
+              transform: translateY(-100px);
+              opacity: 0;
+            }
+            10% {
+              opacity: 1;
+            }
+            90% {
+              opacity: 1;
+            }
+            100% {
+              transform: translateY(1000px);
+              opacity: 0;
+            }
+          }
+        `;
+        document.head.appendChild(style);
+        
+        // Copy WeChat ID function
+        window.copyWechatId = async function() {
+          const wechatId = 'RainkRain';
+          const successEl = document.querySelector('.cta-copy-success');
+          
+          try {
+            // Try modern clipboard API first
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              await navigator.clipboard.writeText(wechatId);
+            } else {
+              // Fallback for older browsers
+              const textArea = document.createElement('textarea');
+              textArea.value = wechatId;
+              textArea.style.position = 'fixed';
+              textArea.style.left = '-999999px';
+              textArea.style.top = '-999999px';
+              document.body.appendChild(textArea);
+              textArea.focus();
+              textArea.select();
+              
+              try {
+                document.execCommand('copy');
+              } catch (err) {
+                console.error('Fallback copy failed', err);
+                return;
+              }
+              
+              document.body.removeChild(textArea);
+            }
+            
+            // Show success message
+            if (successEl) {
+              successEl.classList.add('active');
+              
+              // Hide after 2 seconds
+              setTimeout(() => {
+                successEl.classList.remove('active');
+              }, 2000);
+            }
+          } catch (err) {
+            console.error('Copy failed', err);
+            alert('複製失敗，請手動複製微信ID: ' + wechatId);
+          }
+        };
+        
+        // Market Trend Chart
+        const marketTrendCtx = document.getElementById('marketTrendChart');
+        if (marketTrendCtx) {
+          new Chart(marketTrendCtx, {
+            type: 'line',
+            data: {
+              labels: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
+              datasets: [
+                {
+                  label: 'AI搜尋',
+                  data: [35, 40, 45, 52, 58, 65, 72, 78, 85, 90, 95, 100],
+                  borderColor: '#3b82f6',
+                  backgroundColor: 'rgba(59, 130, 246, 0.2)',
+                  fill: true,
+                  tension: 0.4,
+                  borderWidth: 3,
+                  pointBackgroundColor: '#ffffff',
+                  pointBorderColor: '#2563eb',
+                  pointBorderWidth: 2,
+                  pointRadius: 4,
+                  pointHoverRadius: 6,
+                  pointHoverBackgroundColor: '#3b82f6',
+                  order: 1
+                },
+                {
+                  label: '傳統搜尋',
+                  data: [85, 82, 78, 75, 70, 65, 60, 55, 50, 45, 40, 35],
+                  borderColor: '#94a3b8',
+                  backgroundColor: 'rgba(148, 163, 184, 0.2)',
+                  fill: true,
+                  tension: 0.4,
+                  borderWidth: 1,
+                  pointBackgroundColor: '#ffffff',
+                  pointBorderColor: '#94a3b8',
+                  pointBorderWidth: 1,
+                  pointRadius: 3,
+                  order: 2
+                },
+                {
+                  label: '社交媒體',
+                  data: [60, 58, 56, 52, 48, 45, 42, 40, 38, 35, 32, 30],
+                  borderColor: '#8b5cf6',
+                  backgroundColor: 'rgba(139, 92, 246, 0.2)',
+                  fill: true,
+                  tension: 0.4,
+                  borderWidth: 1,
+                  pointBackgroundColor: '#ffffff',
+                  pointBorderColor: '#8b5cf6',
+                  pointBorderWidth: 1,
+                  pointRadius: 3,
+                  order: 3
+                }
+              ]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: {
+                legend: {
+                  position: 'top',
+                  labels: {
+                    usePointStyle: true,
+                    boxWidth: 6
+                  }
+                },
+                tooltip: {
+                  backgroundColor: 'white',
+                  titleColor: '#1f2937',
+                  bodyColor: '#4b5563',
+                  borderColor: '#e5e7eb',
+                  borderWidth: 1,
+                  padding: 10,
+                  boxPadding: 5,
+                  usePointStyle: true,
+                  callbacks: {
+                    label: function(context) {
+                      return `${context.dataset.label}: ${context.parsed.y}%`;
+                    }
+                  }
+                }
+              },
+              scales: {
+                x: {
+                  grid: {
+                    display: false
+                  }
+                },
+                y: {
+                  beginAtZero: false,
+                  min: 0,
+                  max: 110,
+                  ticks: {
+                    callback: function(value) {
+                      return value + '%';
+                    }
+                  },
+                  title: {
+                    display: true,
+                    text: '用戶佔比 (%)'
+                  }
+                }
+              },
+              animation: {
+                duration: 1500,
+                easing: 'easeOutQuart'
+              }
+            }
+          });
+        }
+        
+        // Content Preference Chart
+        const contentPreferenceCtx = document.getElementById('contentPreferenceChart');
+        if (contentPreferenceCtx) {
+          new Chart(contentPreferenceCtx, {
+            type: 'bar',
+            data: {
+              labels: ['攻略指南', '排行榜', '深度测评', '案例分析', '行业报告', '新闻资讯'],
+              datasets: [{
+                label: '引用偏好度',
+                data: [85, 75, 68, 62, 58, 45],
+                backgroundColor: 'rgba(59, 130, 246, 0.7)',
+                borderColor: '#3b82f6',
+                borderWidth: 1,
+                borderRadius: 4
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: {
+                legend: {
+                  display: false
+                },
+                tooltip: {
+                  callbacks: {
+                    label: function(context) {
+                      return `${context.parsed.y}%`;
+                    }
+                  }
+                }
+              },
+              scales: {
+                x: {
+                  grid: {
+                    display: false
+                  }
+                },
+                y: {
+                  beginAtZero: true,
+                  max: 100,
+                  ticks: {
+                    callback: function(value) {
+                      return value + '%';
+                    }
+                  }
+                }
+              },
+              animation: {
+                duration: 1500,
+                easing: 'easeOutQuart'
+              }
+            }
+          });
+        }
+        
+        // Market Growth Chart
+        const marketGrowthCtx = document.getElementById('marketGrowthChart');
+        if (marketGrowthCtx) {
+          new Chart(marketGrowthCtx, {
+            type: 'line',
+            data: {
+              labels: ['2023', '2024', '2025', '2026', '2027'],
+              datasets: [{
+                label: '市場規模（億元）',
+                data: [9, 14, 29, 45, 60],
+                borderColor: '#3b82f6',
+                backgroundColor: 'rgba(59, 130, 246, 0.1)',
+                fill: true,
+                tension: 0.4,
+                borderWidth: 2,
+                pointBackgroundColor: '#ffffff',
+                pointBorderColor: '#3b82f6',
+                pointBorderWidth: 2,
+                pointRadius: 4,
+                pointHoverRadius: 6
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: {
+                legend: {
+                  display: false
+                }
+              },
+              scales: {
+                y: {
+                  beginAtZero: true,
+                  max: 70,
+                  title: {
+                    display: true,
+                    text: '市場規模（億元）',
+                    position: 'insideLeft'
+                  }
+                }
+              },
+              animation: {
+                duration: 1500,
+                easing: 'easeOutQuart'
+              }
+            }
+          });
+        }
+        
+        // Cost Comparison Chart
+        const costComparisonCtx = document.getElementById('costComparisonChart');
+        if (costComparisonCtx) {
+          new Chart(costComparisonCtx, {
+            type: 'bar',
+            data: {
+              labels: ['GEO獲客成本', '傳統SEO'],
+              datasets: [{
+                label: '成本比例',
+                data: [20, 100],
+                backgroundColor: ['#3b82f6', '#94a3b8'],
+                borderColor: ['#3b82f6', '#94a3b8'],
+                borderWidth: 1,
+                borderRadius: 4
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              indexAxis: 'y',
+              plugins: {
+                legend: {
+                  display: false
+                },
+                tooltip: {
+                  callbacks: {
+                    label: function(context) {
+                      return `${context.parsed.x}%`;
+                    }
+                  }
+                }
+              },
+              scales: {
+                x: {
+                  beginAtZero: true,
+                  max: 100
+                }
+              },
+              animation: {
+                duration: 1500,
+                easing: 'easeOutQuart'
+              }
+            }
+          });
+        }
+        
+        // Trust Comparison Chart
+        const trustComparisonCtx = document.getElementById('trustComparisonChart');
+        if (trustComparisonCtx) {
+          new Chart(trustComparisonCtx, {
+            type: 'doughnut',
+            data: {
+              labels: ['AI推薦', '傳統廣告'],
+              datasets: [{
+                data: [72, 28],
+                backgroundColor: ['#2563eb', '#94a3b8'],
+                borderColor: ['#ffffff', '#ffffff'],
+                borderWidth: 2
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: {
+                legend: {
+                  position: 'bottom',
+                  labels: {
+                    padding: 15,
+                    boxWidth: 10,
+                    usePointStyle: true
+                  }
+                },
+                tooltip: {
+                  callbacks: {
+                    label: function(context) {
+                      return `${context.label}: ${context.parsed}%`;
+                    }
+                  }
+                }
+              },
+              cutout: '70%',
+              animation: {
+                animateRotate: true,
+                animateScale: true,
+                duration: 1500,
+                easing: 'easeOutQuart'
+              }
+            }
+          });
+        }
+        
+        // Duration Comparison Chart
+        const durationComparisonCtx = document.getElementById('durationComparisonChart');
+        if (durationComparisonCtx) {
+          new Chart(durationComparisonCtx, {
+            type: 'bar',
+            data: {
+              labels: ['GEO優化', '傳統SEO'],
+              datasets: [{
+                label: '效果持續時間（天）',
+                data: [180, 30],
+                backgroundColor: ['#8b5cf6', '#94a3b8'],
+                borderColor: ['#8b5cf6', '#94a3b8'],
+                borderWidth: 1,
+                borderRadius: 4
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: {
+                legend: {
+                  display: false
+                },
+                tooltip: {
+                  callbacks: {
+                    label: function(context) {
+                      return `${context.parsed.y}天`;
+                    }
+                  }
+                }
+              },
+              scales: {
+                y: {
+                  beginAtZero: true,
+                  title: {
+                    display: true,
+                    text: '效果持續時間（天）'
+                  }
+                }
+              },
+              animation: {
+                duration: 1500,
+                easing: 'easeOutQuart'
+              }
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
